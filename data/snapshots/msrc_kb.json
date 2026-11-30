@@ -1,9 +1,16 @@
 {
- "fetched_at": "2026-11-29T16:18:55Z",
+ "fetched_at": "2026-11-30T20:18:29Z",
  "source": "https://api.msrc.microsoft.com/cvrf/v3.0/",
- "cve_count": 19,
- "patch_count": 140,
+ "cve_count": 18,
+ "patch_count": 129,
  "cves": {
+  "CVE-2009-0563": {
+   "document_id": null,
+   "document_title": "",
+   "patches": [],
+   "source": "live",
+   "note": "MSRC has no security update for this CVE."
+  },
   "CVE-2014-4113": {
    "document_id": null,
    "document_title": "",
@@ -411,150 +418,6 @@
       "6.2.9200.23372"
      ],
      "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003697",
-     "restart": "Yes"
-    }
-   ],
-   "source": "live",
-   "note": ""
-  },
-  "CVE-2021-34448": {
-   "document_id": "2021-Jul",
-   "document_title": "July 2021 Security Updates",
-   "patches": [
-    {
-     "kb": "KB5004237",
-     "products": [
-      "Windows 10 Version 21H1 for x64-based Systems",
-      "Windows 10 Version 21H1 for ARM64-based Systems",
-      "Windows 10 Version 21H1 for 32-bit Systems",
-      "Windows 10 Version 2004 for 32-bit Systems",
-      "Windows 10 Version 2004 for ARM64-based Systems",
-      "Windows 10 Version 2004 for x64-based Systems",
-      "Windows 10 Version 20H2 for 32-bit Systems",
-      "Windows 10 Version 20H2 for ARM64-based Systems"
-     ],
-     "product_count": 8,
-     "fixed_builds": [
-      "10.0.19043.1110",
-      "10.0.19041.1110",
-      "10.0.19042.1110"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5004237",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5004238",
-     "products": [
-      "Windows 10 Version 1607 for 32-bit Systems",
-      "Windows 10 Version 1607 for x64-based Systems",
-      "Windows Server 2016"
-     ],
-     "product_count": 3,
-     "fixed_builds": [
-      "10.0.14393.4530"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5004238",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5004244",
-     "products": [
-      "Windows 10 Version 1809 for 32-bit Systems",
-      "Windows 10 Version 1809 for x64-based Systems",
-      "Windows 10 Version 1809 for ARM64-based Systems",
-      "Windows Server 2019"
-     ],
-     "product_count": 4,
-     "fixed_builds": [
-      "10.0.17763.2061"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5004244",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5004245",
-     "products": [
-      "Windows 10 Version 1909 for 32-bit Systems",
-      "Windows 10 Version 1909 for x64-based Systems",
-      "Windows 10 Version 1909 for ARM64-based Systems"
-     ],
-     "product_count": 3,
-     "fixed_builds": [
-      "10.0.18363.1679"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5004245",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5004249",
-     "products": [
-      "Windows 10 for 32-bit Systems",
-      "Windows 10 for x64-based Systems"
-     ],
-     "product_count": 2,
-     "fixed_builds": [
-      "10.0.10240.19003"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5004249",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5004289",
-     "products": [
-      "Windows 7 for 32-bit Systems Service Pack 1",
-      "Windows 7 for x64-based Systems Service Pack 1",
-      "Windows Server 2008 R2 for x64-based Systems Service Pack 1"
-     ],
-     "product_count": 3,
-     "fixed_builds": [
-      "6.1.7601.25661"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5004289",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5004294",
-     "products": [
-      "Windows Server 2012"
-     ],
-     "product_count": 1,
-     "fixed_builds": [
-      "6.2.9200.23409"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5004294",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5004298",
-     "products": [
-      "Windows 8.1 for 32-bit systems",
-      "Windows 8.1 for x64-based systems",
-      "Windows Server 2012 R2",
-      "Windows RT 8.1"
-     ],
-     "product_count": 4,
-     "fixed_builds": [
-      "6.3.9600.20069"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5004298",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5005563",
-     "products": [
-      "Windows 7 for 32-bit Systems Service Pack 1",
-      "Windows 7 for x64-based Systems Service Pack 1",
-      "Windows Server 2008 R2 for x64-based Systems Service Pack 1",
-      "Windows 8.1 for 32-bit systems",
-      "Windows 8.1 for x64-based systems",
-      "Windows Server 2012",
-      "Windows Server 2012 R2"
-     ],
-     "product_count": 7,
-     "fixed_builds": [
-      "1.001"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5005563",
      "restart": "Yes"
     }
    ],
@@ -1271,38 +1134,6 @@
      ],
      "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5012670",
      "restart": "Yes"
-    }
-   ],
-   "source": "live",
-   "note": ""
-  },
-  "CVE-2023-41763": {
-   "document_id": "2023-Oct",
-   "document_title": "October 2023 Security Updates",
-   "patches": [
-    {
-     "kb": "KB3061064",
-     "products": [
-      "Skype for Business Server 2015 CU13"
-     ],
-     "product_count": 1,
-     "fixed_builds": [
-      "6.0.9319.869"
-     ],
-     "url": "https://www.microsoft.com/download/details.aspx?familyid=0d08ed37-106a-456f-a5c6-61df22588bec",
-     "restart": "Maybe"
-    },
-    {
-     "kb": "KB4470124",
-     "products": [
-      "Skype for Business Server 2019 CU7"
-     ],
-     "product_count": 1,
-     "fixed_builds": [
-      "7.0.246.530"
-     ],
-     "url": "https://support.microsoft.com/help/4470124",
-     "restart": "Maybe"
     }
    ],
    "source": "live",

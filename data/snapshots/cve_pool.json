@@ -8,8 +8,8 @@
   "in_kev": true,
   "ransomware": false,
   "date_added": "2026-11-27",
-  "cvss": null,
-  "cvss_vector": null,
+  "cvss": 8.6,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
   "epss": null
  },
  {
@@ -21,8 +21,8 @@
   "in_kev": true,
   "ransomware": false,
   "date_added": "2026-11-27",
-  "cvss": null,
-  "cvss_vector": null,
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
   "epss": null
  },
  {
@@ -36,7 +36,7 @@
   "date_added": "2026-11-27",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.05461
+  "epss": 0.05483
  },
  {
   "cve": "CVE-2026-103406",
@@ -335,7 +335,7 @@
   "date_added": "2026-11-18",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.02695
+  "epss": 0.06551
  },
  {
   "cve": "CVE-2026-115731",
@@ -621,7 +621,7 @@
   "date_added": "2026-10-28",
   "cvss": 7.8,
   "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.02959
+  "epss": 0.23562
  },
  {
   "cve": "CVE-2026-48356",
@@ -804,19 +804,6 @@
   "cvss": 5.4,
   "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H/E:P/RL:O/RC:C",
   "epss": 0.00826
- },
- {
-  "cve": "CVE-2026-21589",
-  "vendor": "Atlassian",
-  "product": "Multiple Products",
-  "name": "Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-10-15",
-  "cvss": 9.3,
-  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H",
-  "epss": 0.04275
  },
  {
   "cve": "CVE-2025-53770",
@@ -1053,160 +1040,160 @@
   "epss": 0.80879
  },
  {
-  "cve": "CVE-2021-34448",
-  "vendor": "Microsoft",
-  "product": "Windows",
-  "name": "Microsoft Windows Scripting Engine Memory Corruption Vulnerability",
-  "family": "windows",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2021-11-03",
-  "cvss": 6.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N/E:F/RL:O/RC:C",
-  "epss": 0.40325
- },
- {
-  "cve": "CVE-2018-11776",
-  "vendor": "Apache",
-  "product": "Struts",
-  "name": "Apache Struts Remote Code Execution Vulnerability",
+  "cve": "CVE-2022-22947",
+  "vendor": "VMware",
+  "product": "Spring Cloud Gateway",
+  "name": "VMware Spring Cloud Gateway Code Injection Vulnerability",
   "family": "linux",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2021-11-03",
-  "cvss": 8.1,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.99996
+  "date_added": "2022-05-16",
+  "cvss": 10.0,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+  "epss": 0.9557
  },
  {
-  "cve": "CVE-2022-46169",
-  "vendor": "Cacti",
-  "product": "Cacti",
-  "name": "Cacti Command Injection Vulnerability",
-  "family": "any",
+  "cve": "CVE-2024-29745",
+  "vendor": "Android",
+  "product": "Pixel",
+  "name": "Android Pixel Information Disclosure Vulnerability",
+  "family": "workstation",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2023-02-16",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.98151
+  "date_added": "2024-04-04",
+  "cvss": 5.5,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+  "epss": 0.00275
  },
  {
-  "cve": "CVE-2015-7755",
+  "cve": "CVE-2020-1631",
   "vendor": "Juniper",
-  "product": "ScreenOS",
-  "name": "Juniper ScreenOS Improper Authentication Vulnerability",
+  "product": "Junos OS",
+  "name": "Juniper Junos OS Path Traversal Vulnerability",
   "family": "network",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2025-10-02",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.614
+  "date_added": "2022-03-25",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "epss": 0.04865
  },
  {
-  "cve": "CVE-2020-7961",
-  "vendor": "Liferay",
-  "product": "Liferay Portal",
-  "name": "Liferay Portal Deserialization of Untrusted Data Vulnerability",
+  "cve": "CVE-2021-36742",
+  "vendor": "Trend Micro",
+  "product": "Apex One, Apex One as a Service, and Worry-Free Business Security",
+  "name": "Trend Micro Multiple Products Improper Input Validation Vulnerability",
   "family": "any",
   "in_kev": true,
   "ransomware": false,
   "date_added": "2021-11-03",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.99905
+  "cvss": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.01482
  },
  {
-  "cve": "CVE-2023-25280",
-  "vendor": "D-Link",
-  "product": "DIR-820 Router",
-  "name": "D-Link DIR-820 Router OS Command Injection Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2024-09-30",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.74893
- },
- {
-  "cve": "CVE-2015-5317",
-  "vendor": "Jenkins",
-  "product": "Jenkins User Interface (UI)",
-  "name": "Jenkins User Interface (UI) Information Disclosure Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2023-05-12",
-  "cvss": 7.5,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-  "epss": 0.23003
- },
- {
-  "cve": "CVE-2024-4671",
-  "vendor": "Google",
-  "product": "Chromium",
-  "name": "Google Chromium Visuals Use-After-Free Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2024-05-13",
-  "cvss": 9.6,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-  "epss": 0.02208
- },
- {
-  "cve": "CVE-2023-41763",
+  "cve": "CVE-2009-0563",
   "vendor": "Microsoft",
-  "product": "Skype for Business",
-  "name": "Microsoft Skype for Business Privilege Escalation Vulnerability",
+  "product": "Office",
+  "name": "Microsoft Office Buffer Overflow Vulnerability",
   "family": "windows",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2023-10-10",
-  "cvss": 5.3,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N/E:P/RL:O/RC:C",
-  "epss": 0.20839
+  "date_added": "2022-06-08",
+  "cvss": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "epss": 0.59634
  },
  {
-  "cve": "CVE-2020-14882",
-  "vendor": "Oracle",
-  "product": "WebLogic Server",
-  "name": "Oracle WebLogic Server Remote Code Execution Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2021-11-03",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.99998
- },
- {
-  "cve": "CVE-2025-20337",
+  "cve": "CVE-2017-6627",
   "vendor": "Cisco",
-  "product": "Identity Services Engine",
-  "name": "Cisco Identity Services Engine Injection Vulnerability",
+  "product": "IOS and IOS XE Software",
+  "name": "Cisco IOS Software and Cisco IOS XE Software UDP Packet Processing Denial-of-Service Vulnerability",
   "family": "network",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2025-07-28",
-  "cvss": 10.0,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-  "epss": 0.02194
+  "date_added": "2022-03-03",
+  "cvss": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "epss": 0.06158
  },
  {
-  "cve": "CVE-2025-6554",
-  "vendor": "Google",
-  "product": "Chromium V8",
-  "name": "Google Chromium V8 Type Confusion Vulnerability",
+  "cve": "CVE-2006-1547",
+  "vendor": "Apache",
+  "product": "Struts 1",
+  "name": "Apache Struts 1 ActionForm Denial-of-Service Vulnerability",
+  "family": "linux",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-01-21",
+  "cvss": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+  "epss": 0.54635
+ },
+ {
+  "cve": "CVE-2024-11680",
+  "vendor": "ProjectSend",
+  "product": "ProjectSend",
+  "name": "ProjectSend Improper Authentication Vulnerability",
   "family": "any",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2025-07-02",
-  "cvss": 8.1,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
-  "epss": 0.0087
+  "date_added": "2024-12-03",
+  "cvss": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.80496
+ },
+ {
+  "cve": "CVE-2024-8957",
+  "vendor": "PTZOptics",
+  "product": "PT30X-SDI/NDI Cameras",
+  "name": "PTZOptics PT30X-SDI/NDI Cameras OS Command Injection Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2024-11-04",
+  "cvss": 7.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.24349
+ },
+ {
+  "cve": "CVE-2021-22991",
+  "vendor": "F5",
+  "product": "BIG-IP Traffic Management Microkernel",
+  "name": "F5 BIG-IP Traffic Management Microkernel Buffer Overflow",
+  "family": "network",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-01-18",
+  "cvss": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.62421
+ },
+ {
+  "cve": "CVE-2015-5123",
+  "vendor": "Adobe",
+  "product": "Flash Player",
+  "name": "Adobe Flash Player Use-After-Free Vulnerability",
+  "family": "workstation",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-04-13",
+  "cvss": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "epss": 0.1883
+ },
+ {
+  "cve": "CVE-2015-8651",
+  "vendor": "Adobe",
+  "product": "Flash Player",
+  "name": "Adobe Flash Player Integer Overflow Vulnerability",
+  "family": "workstation",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-05-25",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "epss": 0.67922
  },
  {
   "cve": "CVE-2026-84430",
@@ -1597,6 +1584,19 @@
   "cvss": 8.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
   "epss": 0.00389
+ },
+ {
+  "cve": "CVE-2026-21589",
+  "vendor": "Atlassian",
+  "product": "Multiple Products",
+  "name": "Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-10-15",
+  "cvss": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H",
+  "epss": 0.04275
  },
  {
   "cve": "CVE-2026-105134",
@@ -2233,7 +2233,7 @@
   "date_added": "2026-04-06",
   "cvss": 9.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-  "epss": 0.09294
+  "epss": 0.10136
  },
  {
   "cve": "CVE-2015-5477",

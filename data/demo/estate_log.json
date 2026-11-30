@@ -1,43 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "days": [
-  {
-   "date": "2026-10-31",
-   "fixed": [],
-   "new_kev": [
-    {
-     "cve": "CVE-2026-111357",
-     "name": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-     "vendor": "Ivanti",
-     "product": "Connect Secure",
-     "hosts": [
-      "hl-edge-fw-019.lab.invalid",
-      "hl-edge-rtr-007.lab.invalid",
-      "hl-edge-fw-027.lab.invalid",
-      "hl-edge-rtr-002.lab.invalid"
-     ]
-    },
-    {
-     "cve": "CVE-2026-118527",
-     "name": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-     "vendor": "Ivanti",
-     "product": "Connect Secure",
-     "hosts": [
-      "hl-edge-fw-030.lab.invalid",
-      "hl-edge-fw-002.lab.invalid",
-      "hl-edge-fw-025.lab.invalid"
-     ]
-    }
-   ],
-   "discovered": [
-    {
-     "cve": "CVE-2026-84334",
-     "host": "hl-pay-srv-002.lab.invalid"
-    }
-   ],
-   "reopened": []
-  },
   {
    "date": "2026-11-01",
    "fixed": [
@@ -1551,6 +1515,49 @@
      "host": "hl-corp-srv-084.lab.invalid"
     }
    ],
+   "reopened": []
+  },
+  {
+   "date": "2026-11-30",
+   "fixed": [
+    {
+     "cve": "CVE-2026-75627",
+     "host": "hl-corp-srv-017.lab.invalid",
+     "owner": "Sofia Almeida"
+    },
+    {
+     "cve": "CVE-2026-15585",
+     "host": "hl-edge-fw-004.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2026-131914",
+     "host": "hl-edge-fw-021.lab.invalid",
+     "owner": "Owen Park"
+    },
+    {
+     "cve": "CVE-2025-41450",
+     "host": "hl-pay-srv-027.lab.invalid",
+     "owner": "Priya Shah"
+    },
+    {
+     "cve": "CVE-2026-133303",
+     "host": "hl-edge-fw-016.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2026-42016",
+     "host": "hl-edge-rtr-010.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2026-48710",
+     "host": "hl-pay-lnx-007.lab.invalid",
+     "owner": "Luis Ortega"
+    }
+   ],
+   "new_kev": [],
+   "discovered": [],
    "reopened": []
   }
  ]
