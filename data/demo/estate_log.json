@@ -1,71 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-11-30",
+ "as_of": "2026-12-02",
  "days": [
-  {
-   "date": "2026-11-01",
-   "fixed": [
-    {
-     "cve": "CVE-2013-2465",
-     "host": "hl-portal-ws-034.lab.invalid",
-     "owner": "Jonah Reid"
-    }
-   ],
-   "new_kev": [],
-   "discovered": [
-    {
-     "cve": "CVE-2026-75091",
-     "host": "hl-edge-fw-003.lab.invalid"
-    },
-    {
-     "cve": "CVE-2026-84353",
-     "host": "hl-corp-ws-037.lab.invalid"
-    }
-   ],
-   "reopened": []
-  },
-  {
-   "date": "2026-11-02",
-   "fixed": [
-    {
-     "cve": "CVE-2026-111357",
-     "host": "hl-edge-rtr-007.lab.invalid",
-     "owner": "Jonah Reid"
-    },
-    {
-     "cve": "CVE-2026-85880",
-     "host": "hl-corp-srv-039.lab.invalid",
-     "owner": "Sofia Almeida"
-    },
-    {
-     "cve": "CVE-2026-96652",
-     "host": "hl-portal-ws-042.lab.invalid",
-     "owner": "Jonah Reid"
-    },
-    {
-     "cve": "CVE-2026-109619",
-     "host": "hl-edge-fw-012.lab.invalid",
-     "owner": "Owen Park"
-    },
-    {
-     "cve": "CVE-2026-96654",
-     "host": "hl-edge-fw-032.lab.invalid",
-     "owner": "Owen Park"
-    }
-   ],
-   "new_kev": [],
-   "discovered": [
-    {
-     "cve": "CVE-2026-74904",
-     "host": "hl-portal-lnx-002.lab.invalid"
-    },
-    {
-     "cve": "CVE-2026-84351",
-     "host": "hl-pay-srv-077.lab.invalid"
-    }
-   ],
-   "reopened": []
-  },
   {
    "date": "2026-11-03",
    "fixed": [
@@ -1558,6 +1494,108 @@
    ],
    "new_kev": [],
    "discovered": [],
+   "reopened": []
+  },
+  {
+   "date": "2026-12-01",
+   "fixed": [
+    {
+     "cve": "CVE-2024-27834",
+     "host": "hl-portal-ws-063.lab.invalid",
+     "owner": "Amira Haddad"
+    },
+    {
+     "cve": "CVE-2026-129448",
+     "host": "hl-id-lnx-053.lab.invalid",
+     "owner": "Elena Voss"
+    },
+    {
+     "cve": "CVE-2026-133469",
+     "host": "hl-corp-ws-039.lab.invalid",
+     "owner": "Sofia Almeida"
+    },
+    {
+     "cve": "CVE-2024-10441",
+     "host": "hl-pay-srv-076.lab.invalid",
+     "owner": "Priya Shah"
+    },
+    {
+     "cve": "CVE-2023-27350",
+     "host": "hl-pay-ws-069.lab.invalid",
+     "owner": "Luis Ortega"
+    }
+   ],
+   "new_kev": [
+    {
+     "cve": "CVE-2026-125160",
+     "name": "TYPO3 CMS Information Disclosure Vulnerability",
+     "vendor": "TYPO3",
+     "product": "TYPO3 CMS",
+     "hosts": [
+      "hl-edge-rtr-001.lab.invalid",
+      "hl-claims-srv-088.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-61500",
+     "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+     "vendor": "Rejetto",
+     "product": "HTTP File Server (HFS)",
+     "hosts": [
+      "hl-edge-fw-019.lab.invalid",
+      "hl-pay-lnx-015.lab.invalid",
+      "hl-corp-srv-092.lab.invalid",
+      "hl-id-srv-091.lab.invalid"
+     ]
+    }
+   ],
+   "discovered": [],
+   "reopened": []
+  },
+  {
+   "date": "2026-12-02",
+   "fixed": [
+    {
+     "cve": "CVE-2026-40217",
+     "host": "hl-portal-ws-003.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2026-87491",
+     "host": "hl-pay-srv-031.lab.invalid",
+     "owner": "Luis Ortega"
+    },
+    {
+     "cve": "CVE-2026-76504",
+     "host": "hl-edge-fw-018.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2026-61500",
+     "host": "hl-id-srv-091.lab.invalid",
+     "owner": "Marcus Chen"
+    },
+    {
+     "cve": "CVE-2026-84425",
+     "host": "hl-id-srv-001.lab.invalid",
+     "owner": "Marcus Chen"
+    }
+   ],
+   "new_kev": [],
+   "discovered": [
+    {
+     "cve": "CVE-2026-84354",
+     "host": "hl-corp-ws-014.lab.invalid"
+    },
+    {
+     "cve": "CVE-2026-84335",
+     "host": "hl-portal-ws-056.lab.invalid"
+    },
+    {
+     "cve": "CVE-2026-84325",
+     "host": "hl-corp-ws-054.lab.invalid"
+    }
+   ],
    "reopened": []
   }
  ]
