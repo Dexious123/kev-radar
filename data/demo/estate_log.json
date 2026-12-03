@@ -1,49 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "days": [
-  {
-   "date": "2026-11-03",
-   "fixed": [
-    {
-     "cve": "CVE-2026-48710",
-     "host": "hl-id-lnx-058.lab.invalid",
-     "owner": "Elena Voss"
-    },
-    {
-     "cve": "CVE-2026-106931",
-     "host": "hl-corp-srv-015.lab.invalid",
-     "owner": "Hannah Brooks"
-    },
-    {
-     "cve": "CVE-2026-111497",
-     "host": "hl-portal-cld-012.lab.invalid",
-     "owner": "Jonah Reid"
-    },
-    {
-     "cve": "CVE-2026-93952",
-     "host": "hl-id-lnx-047.lab.invalid",
-     "owner": "Marcus Chen"
-    },
-    {
-     "cve": "CVE-2026-87491",
-     "host": "hl-portal-lnx-032.lab.invalid",
-     "owner": "Jonah Reid"
-    }
-   ],
-   "new_kev": [],
-   "discovered": [
-    {
-     "cve": "CVE-2026-81928",
-     "host": "hl-portal-cld-008.lab.invalid"
-    },
-    {
-     "cve": "CVE-2026-84427",
-     "host": "hl-portal-lnx-025.lab.invalid"
-    }
-   ],
-   "reopened": []
-  },
   {
    "date": "2026-11-04",
    "fixed": [
@@ -1597,6 +1555,59 @@
     }
    ],
    "reopened": []
+  },
+  {
+   "date": "2026-12-03",
+   "fixed": [
+    {
+     "cve": "CVE-2026-90817",
+     "host": "hl-edge-fw-001.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2026-84425",
+     "host": "hl-pay-srv-076.lab.invalid",
+     "owner": "Priya Shah"
+    },
+    {
+     "cve": "CVE-2026-96656",
+     "host": "hl-edge-fw-023.lab.invalid",
+     "owner": "Owen Park"
+    },
+    {
+     "cve": "CVE-2026-129243",
+     "host": "hl-claims-ws-004.lab.invalid",
+     "owner": "Noah Berger"
+    },
+    {
+     "cve": "CVE-2026-76466",
+     "host": "hl-edge-fw-002.lab.invalid",
+     "owner": "Owen Park"
+    },
+    {
+     "cve": "CVE-2023-25914",
+     "host": "hl-corp-srv-032.lab.invalid",
+     "owner": "Hannah Brooks"
+    },
+    {
+     "cve": "CVE-2026-120705",
+     "host": "hl-edge-rtr-001.lab.invalid",
+     "owner": "Owen Park"
+    }
+   ],
+   "new_kev": [],
+   "discovered": [
+    {
+     "cve": "CVE-2026-74906",
+     "host": "hl-edge-fw-026.lab.invalid"
+    }
+   ],
+   "reopened": [
+    {
+     "cve": "CVE-2026-124194",
+     "host": "hl-corp-ws-016.lab.invalid"
+    }
+   ]
   }
  ]
 }
