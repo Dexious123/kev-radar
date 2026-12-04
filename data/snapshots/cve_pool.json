@@ -1,5 +1,18 @@
 [
  {
+  "cve": "CVE-2026-87887",
+  "vendor": "Acronis",
+  "product": "Acronis Backup",
+  "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-03",
+  "cvss": 7.5,
+  "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "epss": 0.01841
+ },
+ {
   "cve": "CVE-2026-125160",
   "vendor": "TYPO3",
   "product": "TYPO3 CMS",
@@ -23,7 +36,7 @@
   "date_added": "2026-11-30",
   "cvss": 9.3,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-  "epss": 0.06452
+  "epss": 0.5532
  },
  {
   "cve": "CVE-2026-120705",
@@ -205,7 +218,7 @@
   "date_added": "2026-11-24",
   "cvss": 7.1,
   "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:N",
-  "epss": 0.01055
+  "epss": 0.01121
  },
  {
   "cve": "CVE-2026-131914",
@@ -231,7 +244,7 @@
   "date_added": "2026-11-24",
   "cvss": 8.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.13979
+  "epss": 0.14952
  },
  {
   "cve": "CVE-2026-133968",
@@ -244,7 +257,7 @@
   "date_added": "2026-11-23",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.6275
+  "epss": 0.62874
  },
  {
   "cve": "CVE-2026-134624",
@@ -361,7 +374,7 @@
   "date_added": "2026-11-18",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.6022
+  "epss": 0.66633
  },
  {
   "cve": "CVE-2026-115731",
@@ -660,7 +673,7 @@
   "date_added": "2026-10-27",
   "cvss": 9.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
-  "epss": 0.81624
+  "epss": 0.76191
  },
  {
   "cve": "CVE-2026-111497",
@@ -2337,7 +2350,7 @@
   "date_added": "2026-09-30",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.44067
+  "epss": 0.63987
  },
  {
   "cve": "CVE-2026-84334",
@@ -2441,6 +2454,6 @@
   "date_added": "2026-09-02",
   "cvss": 8.8,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
-  "epss": 0.0109
+  "epss": 0.13541
  }
 ]
