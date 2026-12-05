@@ -1,52 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "days": [
-  {
-   "date": "2026-11-05",
-   "fixed": [
-    {
-     "cve": "CVE-2026-67277",
-     "host": "hl-corp-srv-016.lab.invalid",
-     "owner": "Hannah Brooks"
-    },
-    {
-     "cve": "CVE-2026-85102",
-     "host": "hl-id-lnx-048.lab.invalid",
-     "owner": "Marcus Chen"
-    },
-    {
-     "cve": "CVE-2026-11801",
-     "host": "hl-id-lnx-050.lab.invalid",
-     "owner": "Marcus Chen"
-    }
-   ],
-   "new_kev": [
-    {
-     "cve": "CVE-2024-27834",
-     "name": "Apple Multiple Products Improper Authentication Vulnerability",
-     "vendor": "Apple",
-     "product": "Multiple Products",
-     "hosts": [
-      "hl-portal-ws-033.lab.invalid",
-      "hl-claims-ws-022.lab.invalid",
-      "hl-portal-ws-063.lab.invalid",
-      "hl-pay-ws-009.lab.invalid"
-     ]
-    }
-   ],
-   "discovered": [
-    {
-     "cve": "CVE-2026-84358",
-     "host": "hl-portal-ws-066.lab.invalid"
-    },
-    {
-     "cve": "CVE-2026-84357",
-     "host": "hl-claims-ws-013.lab.invalid"
-    }
-   ],
-   "reopened": []
-  },
   {
    "date": "2026-11-06",
    "fixed": [
@@ -1594,6 +1549,54 @@
     }
    ],
    "reopened": []
+  },
+  {
+   "date": "2026-12-05",
+   "fixed": [],
+   "new_kev": [
+    {
+     "cve": "CVE-2026-139934",
+     "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+     "vendor": "Microsoft",
+     "product": "Azure API Management (APIM)",
+     "hosts": [
+      "hl-portal-cld-018.lab.invalid",
+      "hl-claims-srv-067.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-80325",
+     "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+     "vendor": "Ping Identity",
+     "product": "PingIDM",
+     "hosts": [
+      "hl-id-lnx-053.lab.invalid",
+      "hl-id-srv-044.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-80326",
+     "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+     "vendor": "Ping Identity",
+     "product": "PingIDM",
+     "hosts": [
+      "hl-edge-fw-020.lab.invalid",
+      "hl-pay-ws-062.lab.invalid"
+     ]
+    }
+   ],
+   "discovered": [
+    {
+     "cve": "CVE-2026-84355",
+     "host": "hl-corp-ws-050.lab.invalid"
+    }
+   ],
+   "reopened": [
+    {
+     "cve": "CVE-2026-15585",
+     "host": "hl-edge-fw-029.lab.invalid"
+    }
+   ]
   }
  ]
 }
