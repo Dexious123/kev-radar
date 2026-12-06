@@ -1,59 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "days": [
-  {
-   "date": "2026-11-06",
-   "fixed": [
-    {
-     "cve": "CVE-2026-48356",
-     "host": "hl-pay-ws-064.lab.invalid",
-     "owner": "Priya Shah"
-    },
-    {
-     "cve": "CVE-2026-119977",
-     "host": "hl-edge-rtr-005.lab.invalid",
-     "owner": "Jonah Reid"
-    },
-    {
-     "cve": "CVE-2026-109618",
-     "host": "hl-pay-srv-096.lab.invalid",
-     "owner": "Luis Ortega"
-    },
-    {
-     "cve": "CVE-2026-119977",
-     "host": "hl-pay-srv-031.lab.invalid",
-     "owner": "Luis Ortega"
-    },
-    {
-     "cve": "CVE-2026-97229",
-     "host": "hl-claims-ws-006.lab.invalid",
-     "owner": "Hannah Brooks"
-    },
-    {
-     "cve": "CVE-2026-111357",
-     "host": "hl-edge-fw-027.lab.invalid",
-     "owner": "Owen Park"
-    },
-    {
-     "cve": "CVE-2026-102490",
-     "host": "hl-pay-lnx-059.lab.invalid",
-     "owner": "Luis Ortega"
-    }
-   ],
-   "new_kev": [],
-   "discovered": [
-    {
-     "cve": "CVE-2026-75089",
-     "host": "hl-id-srv-052.lab.invalid"
-    },
-    {
-     "cve": "CVE-2026-84358",
-     "host": "hl-corp-ws-070.lab.invalid"
-    }
-   ],
-   "reopened": []
-  },
   {
    "date": "2026-11-07",
    "fixed": [],
@@ -1597,6 +1545,28 @@
      "host": "hl-edge-fw-029.lab.invalid"
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "fixed": [
+    {
+     "cve": "CVE-2026-134624",
+     "host": "hl-id-cld-014.lab.invalid",
+     "owner": "Elena Voss"
+    }
+   ],
+   "new_kev": [],
+   "discovered": [
+    {
+     "cve": "CVE-2026-84352",
+     "host": "hl-pay-ws-020.lab.invalid"
+    },
+    {
+     "cve": "CVE-2026-84349",
+     "host": "hl-claims-ws-004.lab.invalid"
+    }
+   ],
+   "reopened": []
   }
  ]
 }
