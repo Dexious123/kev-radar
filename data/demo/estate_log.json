@@ -1,45 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "days": [
-  {
-   "date": "2026-11-07",
-   "fixed": [],
-   "new_kev": [
-    {
-     "cve": "CVE-2026-19868",
-     "name": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-     "vendor": "SonicWall",
-     "product": "SonicOS SSLVPN",
-     "hosts": [
-      "hl-edge-fw-028.lab.invalid",
-      "hl-edge-fw-002.lab.invalid",
-      "hl-edge-rtr-001.lab.invalid",
-      "hl-edge-fw-025.lab.invalid"
-     ]
-    }
-   ],
-   "discovered": [
-    {
-     "cve": "CVE-2026-84351",
-     "host": "hl-pay-srv-002.lab.invalid"
-    },
-    {
-     "cve": "CVE-2026-84354",
-     "host": "hl-pay-ws-026.lab.invalid"
-    },
-    {
-     "cve": "CVE-2026-84357",
-     "host": "hl-portal-ws-063.lab.invalid"
-    }
-   ],
-   "reopened": [
-    {
-     "cve": "CVE-2026-84869",
-     "host": "hl-pay-lnx-015.lab.invalid"
-    }
-   ]
-  },
   {
    "date": "2026-11-08",
    "fixed": [],
@@ -1567,6 +1529,66 @@
     }
    ],
    "reopened": []
+  },
+  {
+   "date": "2026-12-07",
+   "fixed": [
+    {
+     "cve": "CVE-2026-80326",
+     "host": "hl-edge-fw-020.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2026-103406",
+     "host": "hl-edge-rtr-011.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2026-86218",
+     "host": "hl-corp-ws-047.lab.invalid",
+     "owner": "Hannah Brooks"
+    },
+    {
+     "cve": "CVE-2026-82329",
+     "host": "hl-portal-lnx-038.lab.invalid",
+     "owner": "Amira Haddad"
+    },
+    {
+     "cve": "CVE-2026-133323",
+     "host": "hl-id-cld-011.lab.invalid",
+     "owner": "Marcus Chen"
+    },
+    {
+     "cve": "CVE-2026-129243",
+     "host": "hl-portal-lnx-004.lab.invalid",
+     "owner": "Amira Haddad"
+    },
+    {
+     "cve": "CVE-2026-133311",
+     "host": "hl-pay-srv-076.lab.invalid",
+     "owner": "Priya Shah"
+    }
+   ],
+   "new_kev": [
+    {
+     "cve": "CVE-2026-145693",
+     "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+     "vendor": "Microsoft",
+     "product": "Exchange Server",
+     "hosts": [
+      "hl-pay-ws-064.lab.invalid",
+      "hl-claims-ws-065.lab.invalid",
+      "hl-pay-srv-077.lab.invalid"
+     ]
+    }
+   ],
+   "discovered": [],
+   "reopened": [
+    {
+     "cve": "CVE-2026-76461",
+     "host": "hl-edge-fw-038.lab.invalid"
+    }
+   ]
   }
  ]
 }

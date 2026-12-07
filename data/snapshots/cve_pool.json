@@ -1,5 +1,18 @@
 [
  {
+  "cve": "CVE-2026-145693",
+  "vendor": "Microsoft",
+  "product": "Exchange Server",
+  "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+  "family": "windows",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-07",
+  "cvss": 9.3,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C",
+  "epss": null
+ },
+ {
   "cve": "CVE-2026-139934",
   "vendor": "Microsoft",
   "product": "Azure API Management (APIM)",
@@ -10,7 +23,7 @@
   "date_added": "2026-12-04",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-  "epss": 0.01499
+  "epss": 0.02827
  },
  {
   "cve": "CVE-2026-80325",
@@ -23,7 +36,7 @@
   "date_added": "2026-12-04",
   "cvss": 9.3,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
-  "epss": 0.00697
+  "epss": 0.03063
  },
  {
   "cve": "CVE-2026-80326",
@@ -36,7 +49,7 @@
   "date_added": "2026-12-04",
   "cvss": 9.3,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
-  "epss": 0.00605
+  "epss": 0.02527
  },
  {
   "cve": "CVE-2026-87887",
@@ -62,7 +75,7 @@
   "date_added": "2026-11-30",
   "cvss": 6.3,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A",
-  "epss": 0.00857
+  "epss": 0.0092
  },
  {
   "cve": "CVE-2026-61500",
@@ -88,7 +101,7 @@
   "date_added": "2026-11-27",
   "cvss": 8.6,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
-  "epss": 0.22743
+  "epss": 0.40193
  },
  {
   "cve": "CVE-2026-129243",
@@ -101,7 +114,7 @@
   "date_added": "2026-11-27",
   "cvss": 8.8,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
-  "epss": 0.71195
+  "epss": 0.38507
  },
  {
   "cve": "CVE-2026-136716",
@@ -166,7 +179,7 @@
   "date_added": "2026-11-25",
   "cvss": 8.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.02184
+  "epss": 0.02202
  },
  {
   "cve": "CVE-2023-25915",
@@ -179,7 +192,7 @@
   "date_added": "2026-11-25",
   "cvss": 9.9,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-  "epss": 0.0294
+  "epss": 0.02964
  },
  {
   "cve": "CVE-2026-133324",
@@ -387,7 +400,7 @@
   "date_added": "2026-11-18",
   "cvss": 8.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.83124
+  "epss": 0.84032
  },
  {
   "cve": "CVE-2026-90817",
@@ -413,7 +426,7 @@
   "date_added": "2026-11-18",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.66633
+  "epss": 0.70714
  },
  {
   "cve": "CVE-2026-115731",
@@ -725,7 +738,7 @@
   "date_added": "2026-10-27",
   "cvss": 9.2,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-  "epss": 0.99987
+  "epss": 0.99998
  },
  {
   "cve": "CVE-2026-109618",
@@ -933,7 +946,7 @@
   "date_added": "2026-01-26",
   "cvss": 9.3,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-  "epss": 0.96432
+  "epss": 0.97455
  },
  {
   "cve": "CVE-2023-35078",
@@ -2272,7 +2285,7 @@
   "date_added": "2026-09-22",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.28048
+  "epss": 0.34676
  },
  {
   "cve": "CVE-2023-22894",
@@ -2337,7 +2350,7 @@
   "date_added": "2026-09-18",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.03011
+  "epss": 0.03234
  },
  {
   "cve": "CVE-2025-39964",
@@ -2350,7 +2363,7 @@
   "date_added": "2026-09-18",
   "cvss": 7.8,
   "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.01607
+  "epss": 0.01597
  },
  {
   "cve": "CVE-2024-53150",

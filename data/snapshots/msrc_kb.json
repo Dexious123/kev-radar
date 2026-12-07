@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-06T16:25:34Z",
+ "fetched_at": "2026-12-07T20:49:35Z",
  "source": "https://api.msrc.microsoft.com/cvrf/v3.0/",
- "cve_count": 20,
+ "cve_count": 21,
  "patch_count": 144,
  "cves": {
   "CVE-2014-4113": {
@@ -1769,11 +1769,18 @@
    "note": ""
   },
   "CVE-2026-139934": {
-   "document_id": "Dec-2026",
-   "document_title": "December 2026 Early Security Updates",
+   "document_id": null,
+   "document_title": "",
    "patches": [],
    "source": "live",
-   "note": ""
+   "note": "MSRC has no security update for this CVE."
+  },
+  "CVE-2026-145693": {
+   "document_id": null,
+   "document_title": "",
+   "patches": [],
+   "source": "live",
+   "note": "MSRC has no security update for this CVE."
   },
   "CVE-2026-65660": {
    "document_id": "2026-Aug",
