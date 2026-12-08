@@ -1,19 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "days": [
-  {
-   "date": "2026-11-08",
-   "fixed": [],
-   "new_kev": [],
-   "discovered": [
-    {
-     "cve": "CVE-2026-15748",
-     "host": "hl-id-srv-048.lab.invalid"
-    }
-   ],
-   "reopened": []
-  },
   {
    "date": "2026-11-09",
    "fixed": [
@@ -1589,6 +1577,39 @@
      "host": "hl-edge-fw-038.lab.invalid"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "fixed": [
+    {
+     "cve": "CVE-2026-145693",
+     "host": "hl-claims-ws-065.lab.invalid",
+     "owner": "Noah Berger"
+    },
+    {
+     "cve": "CVE-2026-132165",
+     "host": "hl-edge-fw-001.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2026-133275",
+     "host": "hl-portal-lnx-038.lab.invalid",
+     "owner": "Amira Haddad"
+    },
+    {
+     "cve": "CVE-2026-103406",
+     "host": "hl-edge-fw-003.lab.invalid",
+     "owner": "Owen Park"
+    }
+   ],
+   "new_kev": [],
+   "discovered": [
+    {
+     "cve": "CVE-2026-84334",
+     "host": "hl-claims-srv-003.lab.invalid"
+    }
+   ],
+   "reopened": []
   }
  ]
 }
