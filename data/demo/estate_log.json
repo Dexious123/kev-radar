@@ -1,83 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "days": [
-  {
-   "date": "2026-11-09",
-   "fixed": [
-    {
-     "cve": "CVE-2026-46300",
-     "host": "hl-id-lnx-050.lab.invalid",
-     "owner": "Marcus Chen"
-    },
-    {
-     "cve": "CVE-2026-85046",
-     "host": "hl-pay-srv-023.lab.invalid",
-     "owner": "Priya Shah"
-    },
-    {
-     "cve": "CVE-2021-34527",
-     "host": "hl-id-srv-070.lab.invalid",
-     "owner": "Marcus Chen"
-    },
-    {
-     "cve": "CVE-2026-67277",
-     "host": "hl-corp-srv-046.lab.invalid",
-     "owner": "Sofia Almeida"
-    },
-    {
-     "cve": "CVE-2026-46300",
-     "host": "hl-id-lnx-048.lab.invalid",
-     "owner": "Marcus Chen"
-    }
-   ],
-   "new_kev": [
-    {
-     "cve": "CVE-2026-102895",
-     "name": "GPUStack Improper Authentication Vulnerability",
-     "vendor": "GPUStack",
-     "product": "GPUStack",
-     "hosts": [
-      "hl-edge-fw-004.lab.invalid",
-      "hl-portal-lnx-002.lab.invalid",
-      "hl-corp-ws-068.lab.invalid"
-     ]
-    },
-    {
-     "cve": "CVE-2026-116779",
-     "name": "SignalWire FreeSwitch Code Injection Vulnerability",
-     "vendor": "SignalWire",
-     "product": "FreeSwitch",
-     "hosts": [
-      "hl-portal-cld-002.lab.invalid",
-      "hl-portal-lnx-042.lab.invalid",
-      "hl-corp-ws-053.lab.invalid"
-     ]
-    },
-    {
-     "cve": "CVE-2026-123158",
-     "name": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-     "vendor": "OpenBSD",
-     "product": "OpenSSH",
-     "hosts": [
-      "hl-portal-cld-012.lab.invalid",
-      "hl-portal-lnx-006.lab.invalid",
-      "hl-id-lnx-012.lab.invalid"
-     ]
-    }
-   ],
-   "discovered": [
-    {
-     "cve": "CVE-2026-84430",
-     "host": "hl-edge-rtr-004.lab.invalid"
-    },
-    {
-     "cve": "CVE-2026-84356",
-     "host": "hl-pay-ws-064.lab.invalid"
-    }
-   ],
-   "reopened": []
-  },
   {
    "date": "2026-11-10",
    "fixed": [
@@ -1609,6 +1533,104 @@
      "host": "hl-claims-srv-003.lab.invalid"
     }
    ],
+   "reopened": []
+  },
+  {
+   "date": "2026-12-09",
+   "fixed": [
+    {
+     "cve": "CVE-2026-123158",
+     "host": "hl-portal-lnx-006.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2026-82329",
+     "host": "hl-pay-lnx-045.lab.invalid",
+     "owner": "Priya Shah"
+    },
+    {
+     "cve": "CVE-2026-85046",
+     "host": "hl-edge-fw-036.lab.invalid",
+     "owner": "Owen Park"
+    },
+    {
+     "cve": "CVE-2026-102895",
+     "host": "hl-corp-ws-068.lab.invalid",
+     "owner": "Hannah Brooks"
+    }
+   ],
+   "new_kev": [
+    {
+     "cve": "CVE-2026-131530",
+     "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+     "vendor": "Cisco",
+     "product": "Secure Email Gateway",
+     "hosts": [
+      "hl-edge-fw-017.lab.invalid",
+      "hl-edge-rtr-007.lab.invalid",
+      "hl-edge-fw-036.lab.invalid",
+      "hl-edge-fw-019.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-142748",
+     "name": "Microsoft .NET Framework Code Injection Vulnerability",
+     "vendor": "Microsoft",
+     "product": ".NET Framework",
+     "hosts": [
+      "hl-pay-ws-064.lab.invalid",
+      "hl-pay-ws-048.lab.invalid",
+      "hl-id-srv-091.lab.invalid",
+      "hl-id-srv-038.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-144435",
+     "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+     "vendor": "F5",
+     "product": "AI Guardrails and Red Team",
+     "hosts": [
+      "hl-edge-fw-024.lab.invalid",
+      "hl-edge-fw-009.lab.invalid",
+      "hl-edge-fw-037.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-145717",
+     "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+     "vendor": "F5",
+     "product": "BIG-IP APM",
+     "hosts": [
+      "hl-edge-fw-030.lab.invalid",
+      "hl-edge-rtr-012.lab.invalid",
+      "hl-edge-fw-020.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-23871",
+     "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+     "vendor": "Meta Platforms",
+     "product": "WhatsApp",
+     "hosts": [
+      "hl-edge-fw-008.lab.invalid",
+      "hl-corp-ws-051.lab.invalid",
+      "hl-portal-ws-033.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-52910",
+     "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+     "vendor": "Linux",
+     "product": "Kernel",
+     "hosts": [
+      "hl-portal-cld-017.lab.invalid",
+      "hl-pay-lnx-005.lab.invalid",
+      "hl-id-lnx-013.lab.invalid",
+      "hl-pay-lnx-060.lab.invalid"
+     ]
+    }
+   ],
+   "discovered": [],
    "reopened": []
   }
  ]

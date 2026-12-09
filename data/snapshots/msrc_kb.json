@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-08T19:34:47Z",
+ "fetched_at": "2026-12-09T22:30:13Z",
  "source": "https://api.msrc.microsoft.com/cvrf/v3.0/",
- "cve_count": 27,
- "patch_count": 185,
+ "cve_count": 28,
+ "patch_count": 197,
  "cves": {
   "CVE-2013-2551": {
    "document_id": null,
@@ -2353,6 +2353,166 @@
    "document_id": "2026-Dec",
    "document_title": "December 2026 Security Updates",
    "patches": [],
+   "source": "live",
+   "note": ""
+  },
+  "CVE-2026-142748": {
+   "document_id": "2026-Dec",
+   "document_title": "December 2026 Security Updates",
+   "patches": [
+    {
+     "kb": "KB5134786",
+     "products": [
+      "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2 on Windows 10 version 1607",
+      "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2 on Windows Server 2016"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "2.0.50727.8990 AND 4.7.4152.0"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5134786",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5137282",
+     "products": [
+      "Microsoft .NET Framework 3.5 AND 4.8.1 on Windows 11 version 24H2",
+      "Microsoft .NET Framework 3.5 AND 4.8.1 on Windows 11 version 25H2",
+      "Microsoft .NET Framework 3.5 AND 4.8.1 on Windows Server 2025"
+     ],
+     "product_count": 3,
+     "fixed_builds": [
+      "2.0.50727.9192 AND 4.8.9366.0"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5137282",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5137284",
+     "products": [
+      "Microsoft .NET Framework 3.5 AND 4.8.1 on Windows Server 2022"
+     ],
+     "product_count": 1,
+     "fixed_builds": [
+      "2.0.50727.9192 AND 4.8.9366.0"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5137284",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5137285",
+     "products": [
+      "Microsoft .NET Framework 3.5 AND 4.8.1 on Windows 10 version 21H2",
+      "Microsoft .NET Framework 3.5 AND 4.8.1 on Windows 10 version 22H2"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "2.0.50727.9192 AND 4.8.9366.0"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5137285",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5137287",
+     "products": [
+      "Microsoft .NET Framework 3.5 AND 4.8 on Windows Server 2022"
+     ],
+     "product_count": 1,
+     "fixed_builds": [
+      "2.0.50727.9192 AND 4.8.4813.0"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5137287",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5137288",
+     "products": [
+      "Microsoft .NET Framework 3.5 AND 4.8 on Windows 10 version 21H2",
+      "Microsoft .NET Framework 3.5 AND 4.8 on Windows 10 version 22H2"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "2.0.50727.9192 AND 4.8.4813.0"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5137288",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5137289",
+     "products": [
+      "Microsoft .NET Framework 3.5 AND 4.8 on Windows 10 version 1809",
+      "Microsoft .NET Framework 3.5 AND 4.8 on Windows Server 2019"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "2.0.50727.9077 AND 4.8.4813.0"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5137289",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5137290",
+     "products": [
+      "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2 on Windows Server 2019",
+      "Microsoft .NET Framework 3.5 AND 4.7.2 on Windows 10 version 1809"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "2.0.50727.9077 AND 4.7.4152.0"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5137290",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5137295",
+     "products": [
+      "Microsoft .NET Framework 4.8 on Windows 10 version 1607",
+      "Microsoft .NET Framework 4.8 on Windows Server 2016"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "4.8.4813.0"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5137295",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5137297",
+     "products": [
+      "Microsoft .NET Framework 4.8.1 on Windows 11 version 26H1"
+     ],
+     "product_count": 1,
+     "fixed_builds": [
+      "4.8.9366.0"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5137297",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5137299",
+     "products": [
+      "Microsoft .NET Framework 3.5 AND 4.8.1 on Windows 11 version 26H2"
+     ],
+     "product_count": 1,
+     "fixed_builds": [
+      "2.0.50727.9192 AND 4.8.10011.0"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5137299",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5138063",
+     "products": [
+      "Microsoft .NET Framework 3.5 on Windows 11 version 26H1"
+     ],
+     "product_count": 1,
+     "fixed_builds": [
+      "2.0.50727.9192"
+     ],
+     "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5138063",
+     "restart": "Maybe"
+    }
+   ],
    "source": "live",
    "note": ""
   },
