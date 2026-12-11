@@ -1,9 +1,16 @@
 {
- "fetched_at": "2026-12-09T22:30:13Z",
+ "fetched_at": "2026-12-11T00:15:12Z",
  "source": "https://api.msrc.microsoft.com/cvrf/v3.0/",
- "cve_count": 28,
+ "cve_count": 30,
  "patch_count": 197,
  "cves": {
+  "CVE-2011-3402": {
+   "document_id": null,
+   "document_title": "",
+   "patches": [],
+   "source": "live",
+   "note": "MSRC has no security update for this CVE."
+  },
   "CVE-2013-2551": {
    "document_id": null,
    "document_title": "",
@@ -406,102 +413,6 @@
      "fixed_builds": [],
      "url": "https://www.microsoft.com/downloads/details.aspx?familyid=2a266bf5-20d3-4a81-a447-3ba52cf10c0d",
      "restart": "Maybe"
-    }
-   ],
-   "source": "live",
-   "note": ""
-  },
-  "CVE-2018-8653": {
-   "document_id": "2018-Dec",
-   "document_title": "December 2018 Security Updates",
-   "patches": [
-    {
-     "kb": "KB4483187",
-     "products": [
-      "Internet Explorer 10 on Windows Server 2012",
-      "Internet Explorer 9 on Windows Server 2008 for 32-bit Systems Service Pack 2",
-      "Internet Explorer 9 on Windows Server 2008 for x64-based Systems Service Pack 2",
-      "Internet Explorer 11 on Windows 7 for 32-bit Systems Service Pack 1",
-      "Internet Explorer 11 on Windows 7 for x64-based Systems Service Pack 1",
-      "Internet Explorer 11 on Windows 8.1 for 32-bit systems",
-      "Internet Explorer 11 on Windows 8.1 for x64-based systems",
-      "Internet Explorer 11 on Windows RT 8.1"
-     ],
-     "product_count": 10,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4483187",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4483228",
-     "products": [
-      "Internet Explorer 11 on Windows 10 for 32-bit Systems",
-      "Internet Explorer 11 on Windows 10 for x64-based Systems"
-     ],
-     "product_count": 2,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4483228",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4483229",
-     "products": [
-      "Internet Explorer 11 on Windows 10 Version 1607 for 32-bit Systems",
-      "Internet Explorer 11 on Windows 10 Version 1607 for x64-based Systems",
-      "Internet Explorer 11 on Windows Server 2016"
-     ],
-     "product_count": 3,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4483229",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4483230",
-     "products": [
-      "Internet Explorer 11 on Windows 10 Version 1703 for 32-bit Systems",
-      "Internet Explorer 11 on Windows 10 Version 1703 for x64-based Systems"
-     ],
-     "product_count": 2,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4483230",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4483232",
-     "products": [
-      "Internet Explorer 11 on Windows 10 Version 1709 for 32-bit Systems",
-      "Internet Explorer 11 on Windows 10 Version 1709 for x64-based Systems",
-      "Internet Explorer 11 on Windows 10 Version 1709 for ARM64-based Systems"
-     ],
-     "product_count": 3,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4483232",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4483234",
-     "products": [
-      "Internet Explorer 11 on Windows 10 Version 1803 for 32-bit Systems",
-      "Internet Explorer 11 on Windows 10 Version 1803 for x64-based Systems",
-      "Internet Explorer 11 on Windows 10 Version 1803 for ARM64-based Systems"
-     ],
-     "product_count": 3,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4483234",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4483235",
-     "products": [
-      "Internet Explorer 11 on Windows 10 Version 1809 for 32-bit Systems",
-      "Internet Explorer 11 on Windows 10 Version 1809 for x64-based Systems",
-      "Internet Explorer 11 on Windows 10 Version 1809 for ARM64-based Systems",
-      "Internet Explorer 11 on Windows Server 2019"
-     ],
-     "product_count": 4,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4483235",
-     "restart": "Yes"
     }
    ],
    "source": "live",
@@ -1643,88 +1554,37 @@
    "source": "live",
    "note": ""
   },
-  "CVE-2022-41049": {
-   "document_id": "2022-Nov",
-   "document_title": "November 2022 Security Updates",
+  "CVE-2023-21715": {
+   "document_id": "2023-Feb",
+   "document_title": "February 2023 Security Updates",
+   "patches": [],
+   "source": "live",
+   "note": ""
+  },
+  "CVE-2023-36802": {
+   "document_id": "2023-Sep",
+   "document_title": "September 2023 Security Updates",
    "patches": [
     {
-     "kb": "KB5019080",
+     "kb": "KB5030211",
      "products": [
-      "Windows Server 2022",
-      "Windows Server 2022 (Server Core installation)"
-     ],
-     "product_count": 2,
-     "fixed_builds": [
-      "10.0.20348.1251"
-     ],
-     "url": "",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5019081",
-     "products": [
-      "Windows Server 2022",
-      "Windows Server 2022 (Server Core installation)"
-     ],
-     "product_count": 2,
-     "fixed_builds": [
-      "10.0.20348.1249"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5019081",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5019959",
-     "products": [
-      "Windows 10 Version 21H1 for x64-based Systems",
-      "Windows 10 Version 21H1 for ARM64-based Systems",
-      "Windows 10 Version 21H1 for 32-bit Systems",
-      "Windows 10 Version 20H2 for 32-bit Systems",
-      "Windows 10 Version 20H2 for ARM64-based Systems",
       "Windows 10 Version 21H2 for 32-bit Systems",
       "Windows 10 Version 21H2 for ARM64-based Systems",
-      "Windows 10 Version 21H2 for x64-based Systems"
+      "Windows 10 Version 21H2 for x64-based Systems",
+      "Windows 10 Version 22H2 for x64-based Systems",
+      "Windows 10 Version 22H2 for ARM64-based Systems",
+      "Windows 10 Version 22H2 for 32-bit Systems"
      ],
-     "product_count": 11,
+     "product_count": 6,
      "fixed_builds": [
-      "10.0.19043.2251",
-      "10.0.19042.2251",
-      "10.0.19044.2251",
-      "10.0.19045.2251"
+      "10.0.19044.3448",
+      "10.0.19045.3448"
      ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5019959",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5030211",
      "restart": "Yes"
     },
     {
-     "kb": "KB5019961",
-     "products": [
-      "Windows 11 version 21H2 for x64-based Systems",
-      "Windows 11 version 21H2 for ARM64-based Systems"
-     ],
-     "product_count": 2,
-     "fixed_builds": [
-      "10.0.22000.1219"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5019961",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5019964",
-     "products": [
-      "Windows 10 Version 1607 for 32-bit Systems",
-      "Windows 10 Version 1607 for x64-based Systems",
-      "Windows Server 2016",
-      "Windows Server 2016 (Server Core installation)"
-     ],
-     "product_count": 4,
-     "fixed_builds": [
-      "10.0.14393.5501"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5019964",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5019966",
+     "kb": "KB5030214",
      "products": [
       "Windows 10 Version 1809 for 32-bit Systems",
       "Windows 10 Version 1809 for x64-based Systems",
@@ -1734,35 +1594,61 @@
      ],
      "product_count": 5,
      "fixed_builds": [
-      "10.0.17763.3650"
+      "10.0.17763.4851"
      ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5019966",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5030214",
      "restart": "Yes"
     },
     {
-     "kb": "KB5019970",
+     "kb": "KB5030216",
      "products": [
-      "Windows 10 for 32-bit Systems",
-      "Windows 10 for x64-based Systems"
+      "Windows Server 2022",
+      "Windows Server 2022 (Server Core installation)"
      ],
      "product_count": 2,
      "fixed_builds": [
-      "10.0.10240.19567"
+      "10.0.20348.1970"
      ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5019970",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5030216",
      "restart": "Yes"
     },
     {
-     "kb": "KB5019980",
+     "kb": "KB5030217",
      "products": [
-      "Windows 11 Version 22H2 for x64-based Systems",
-      "Windows 11 Version 22H2 for ARM64-based Systems"
+      "Windows 11 version 21H2 for x64-based Systems",
+      "Windows 11 version 21H2 for ARM64-based Systems"
      ],
      "product_count": 2,
      "fixed_builds": [
-      "10.0.22621.819"
+      "10.0.22000.2416"
      ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5019980",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5030217",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5030219",
+     "products": [
+      "Windows 11 Version 22H2 for ARM64-based Systems",
+      "Windows 11 Version 22H2 for x64-based Systems"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.22621.2283"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5030219",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5030325",
+     "products": [
+      "Windows Server 2022",
+      "Windows Server 2022 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.20348.1964"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5030325",
      "restart": "Yes"
     }
    ],
@@ -2337,6 +2223,152 @@
      ],
      "url": "https://www.microsoft.com/en-us/download/details.aspx?id=108285",
      "restart": "Maybe"
+    }
+   ],
+   "source": "live",
+   "note": ""
+  },
+  "CVE-2026-105519": {
+   "document_id": "2026-Dec",
+   "document_title": "December 2026 Security Updates",
+   "patches": [
+    {
+     "kb": "KB5143578",
+     "products": [
+      "Windows 11 Version 26H1 for ARM64-based Systems",
+      "Windows 11 version 26H1 for x64-based Systems"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.28000.3782"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143578",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5143579",
+     "products": [
+      "Windows 11 Version 24H2 for ARM64-based Systems",
+      "Windows 11 Version 24H2 for x64-based Systems",
+      "Windows 11 Version 25H2 for ARM64-based Systems",
+      "Windows 11 Version 25H2 for x64-based Systems",
+      "Windows 11 Version 26H2 for ARM64-based Systems",
+      "Windows 11 Version 26H2 for x64-based Systems"
+     ],
+     "product_count": 6,
+     "fixed_builds": [
+      "10.0.26100.10251",
+      "10.0.26200.10251",
+      "10.0.26300.10251"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143579",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5143580",
+     "products": [
+      "Windows Server 2025 (Server Core installation)",
+      "Windows Server 2025"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.26100.34034"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143580",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5143581",
+     "products": [
+      "Windows 10 Version 1607 for 32-bit Systems",
+      "Windows 10 Version 1607 for x64-based Systems",
+      "Windows Server 2016",
+      "Windows Server 2016 (Server Core installation)"
+     ],
+     "product_count": 4,
+     "fixed_builds": [
+      "10.0.14393.9784"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143581",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5143582",
+     "products": [
+      "Windows 10 Version 1809 for 32-bit Systems",
+      "Windows 10 Version 1809 for x64-based Systems",
+      "Windows Server 2019",
+      "Windows Server 2019 (Server Core installation)"
+     ],
+     "product_count": 4,
+     "fixed_builds": [
+      "10.0.17763.9625"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143582",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5143583",
+     "products": [
+      "Windows 10 Version 21H2 for 32-bit Systems",
+      "Windows 10 Version 21H2 for ARM64-based Systems",
+      "Windows 10 Version 21H2 for x64-based Systems",
+      "Windows 10 Version 22H2 for 32-bit Systems",
+      "Windows 10 Version 22H2 for ARM64-based Systems",
+      "Windows 10 Version 22H2 for x64-based Systems"
+     ],
+     "product_count": 6,
+     "fixed_builds": [
+      "10.0.19044.7943",
+      "10.0.19045.7943"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143583",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5143584",
+     "products": [
+      "Windows Server 2022",
+      "Windows Server 2022 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.20348.6019"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143584",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5143587",
+     "products": [
+      "Windows 11 Version 24H2 for ARM64-based Systems",
+      "Windows 11 Version 24H2 for x64-based Systems",
+      "Windows 11 Version 25H2 for ARM64-based Systems",
+      "Windows 11 Version 25H2 for x64-based Systems",
+      "Windows 11 Version 26H2 for ARM64-based Systems",
+      "Windows 11 Version 26H2 for x64-based Systems"
+     ],
+     "product_count": 6,
+     "fixed_builds": [
+      "10.0.26100.10187",
+      "10.0.26200.10187",
+      "10.0.26300.10187"
+     ],
+     "url": "",
+     "restart": "No"
+    },
+    {
+     "kb": "KB5143588",
+     "products": [
+      "Windows Server 2025 (Server Core installation)",
+      "Windows Server 2025"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.26100.33922"
+     ],
+     "url": "",
+     "restart": "No"
     }
    ],
    "source": "live",

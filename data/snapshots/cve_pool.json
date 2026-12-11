@@ -1,5 +1,57 @@
 [
  {
+  "cve": "CVE-2026-136858",
+  "vendor": "JetBrains",
+  "product": "TeamCity",
+  "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-10",
+  "cvss": 9.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "epss": 0.01662
+ },
+ {
+  "cve": "CVE-2026-147577",
+  "vendor": "Fortinet",
+  "product": "FortiAnalyzer and FortiManager",
+  "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+  "family": "network",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-10",
+  "cvss": 9.6,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+  "epss": 0.00991
+ },
+ {
+  "cve": "CVE-2026-0342",
+  "vendor": "Palo Alto Networks",
+  "product": "PAN-OS",
+  "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+  "family": "network",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-10",
+  "cvss": 8.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
+  "epss": 0.00426
+ },
+ {
+  "cve": "CVE-2026-105519",
+  "vendor": "Microsoft",
+  "product": "Windows",
+  "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+  "family": "windows",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-10",
+  "cvss": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+  "epss": null
+ },
+ {
   "cve": "CVE-2026-23871",
   "vendor": "Meta Platforms",
   "product": "WhatsApp",
@@ -10,7 +62,7 @@
   "date_added": "2026-12-09",
   "cvss": 3.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
-  "epss": 0.0048
+  "epss": 0.01474
  },
  {
   "cve": "CVE-2026-52910",
@@ -23,7 +75,7 @@
   "date_added": "2026-12-09",
   "cvss": 7.8,
   "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.00157
+  "epss": 0.00407
  },
  {
   "cve": "CVE-2026-142748",
@@ -32,11 +84,11 @@
   "name": "Microsoft .NET Framework Code Injection Vulnerability",
   "family": "windows",
   "in_kev": true,
-  "ransomware": false,
+  "ransomware": true,
   "date_added": "2026-12-09",
   "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
-  "epss": 0.09176
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+  "epss": 0.99064
  },
  {
   "cve": "CVE-2026-145717",
@@ -49,7 +101,7 @@
   "date_added": "2026-12-09",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": null
+  "epss": 0.04357
  },
  {
   "cve": "CVE-2026-144435",
@@ -62,7 +114,7 @@
   "date_added": "2026-12-09",
   "cvss": 6.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
-  "epss": null
+  "epss": 0.0249
  },
  {
   "cve": "CVE-2026-131530",
@@ -75,7 +127,7 @@
   "date_added": "2026-12-09",
   "cvss": 6.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-  "epss": null
+  "epss": 0.02379
  },
  {
   "cve": "CVE-2026-145693",
@@ -257,7 +309,7 @@
   "date_added": "2026-11-25",
   "cvss": 8.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.02202
+  "epss": 0.22055
  },
  {
   "cve": "CVE-2023-25915",
@@ -270,7 +322,7 @@
   "date_added": "2026-11-25",
   "cvss": 9.9,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-  "epss": 0.02964
+  "epss": 0.28316
  },
  {
   "cve": "CVE-2026-133324",
@@ -387,7 +439,7 @@
   "date_added": "2026-11-23",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.62874
+  "epss": 0.78206
  },
  {
   "cve": "CVE-2026-134624",
@@ -803,7 +855,7 @@
   "date_added": "2026-10-27",
   "cvss": 9.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
-  "epss": 0.76191
+  "epss": 0.759
  },
  {
   "cve": "CVE-2026-111497",
@@ -817,32 +869,6 @@
   "cvss": 9.2,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "epss": 0.99998
- },
- {
-  "cve": "CVE-2026-109618",
-  "vendor": "PHP Group",
-  "product": "PHP",
-  "name": "PHP Memory Corruption Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-10-26",
-  "cvss": 9.2,
-  "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-  "epss": 0.99999
- },
- {
-  "cve": "CVE-2026-109619",
-  "vendor": "PHP Group",
-  "product": "PHP",
-  "name": "PHP Stale Internal Request-State Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-10-26",
-  "cvss": 9.2,
-  "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-  "epss": 0.99999
  },
  {
   "cve": "CVE-2025-49706",
@@ -1079,160 +1105,160 @@
   "epss": 0.8675
  },
  {
-  "cve": "CVE-2024-45519",
-  "vendor": "Synacor",
-  "product": "Zimbra Collaboration Suite (ZCS)",
-  "name": "Synacor Zimbra Collaboration Suite (ZCS) Command Execution Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2024-10-03",
-  "cvss": 10.0,
-  "cvss_vector": "CVSS:3.1/AC:L/AV:N/A:H/C:H/I:H/PR:N/S:C/UI:N",
-  "epss": 0.99907
- },
- {
-  "cve": "CVE-2025-25257",
-  "vendor": "Fortinet",
-  "product": "FortiWeb",
-  "name": "Fortinet FortiWeb SQL Injection Vulnerability",
-  "family": "network",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2025-07-18",
-  "cvss": 9.6,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:X/RC:C",
-  "epss": 0.99921
- },
- {
-  "cve": "CVE-2019-2616",
-  "vendor": "Oracle",
-  "product": "BI Publisher (Formerly XML Publisher)",
-  "name": "Oracle BI Publisher Unauthorized Access Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2022-03-25",
-  "cvss": 7.2,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-  "epss": 0.92183
- },
- {
-  "cve": "CVE-2018-8653",
-  "vendor": "Microsoft",
-  "product": "Internet Explorer",
-  "name": "Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability",
-  "family": "windows",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2021-11-03",
-  "cvss": 7.5,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "epss": 0.29606
- },
- {
-  "cve": "CVE-2018-15961",
-  "vendor": "Adobe",
-  "product": "ColdFusion",
-  "name": "Adobe ColdFusion Unrestricted File Upload Vulnerability",
+  "cve": "CVE-2022-22587",
+  "vendor": "Apple",
+  "product": "iOS and macOS",
+  "name": "Apple Memory Corruption Vulnerability",
   "family": "workstation",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2021-11-03",
+  "date_added": "2022-01-28",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.99947
+  "epss": 0.11638
  },
  {
-  "cve": "CVE-2022-41049",
-  "vendor": "Microsoft",
-  "product": "Windows",
-  "name": "Microsoft Windows Mark of the Web (MOTW) Security Feature Bypass Vulnerability",
-  "family": "windows",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2022-11-14",
-  "cvss": 5.4,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L/E:F/RL:O/RC:C",
-  "epss": 0.03174
- },
- {
-  "cve": "CVE-2023-3079",
-  "vendor": "Google",
-  "product": "Chromium V8",
-  "name": "Google Chromium V8 Type Confusion Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2023-06-07",
-  "cvss": 8.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "epss": 0.37858
- },
- {
-  "cve": "CVE-2013-2094",
-  "vendor": "Linux",
-  "product": "Kernel",
-  "name": "Linux Kernel Privilege Escalation Vulnerability",
-  "family": "linux",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2022-09-15",
-  "cvss": 8.4,
-  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.47709
- },
- {
-  "cve": "CVE-2014-2120",
-  "vendor": "Cisco",
-  "product": "Adaptive Security Appliance (ASA)",
-  "name": "Cisco Adaptive Security Appliance (ASA) Cross-Site Scripting (XSS) Vulnerability",
+  "cve": "CVE-2026-24858",
+  "vendor": "Fortinet",
+  "product": "Multiple Products",
+  "name": "Fortinet Multiple Products Authentication Bypass Using an Alternate Path or Channel Vulnerability",
   "family": "network",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2024-11-12",
-  "cvss": 5.4,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
-  "epss": 0.22558
+  "date_added": "2026-01-27",
+  "cvss": 9.4,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+  "epss": 0.86592
  },
  {
-  "cve": "CVE-2019-18426",
-  "vendor": "Meta Platforms",
-  "product": "WhatsApp",
-  "name": "WhatsApp Cross-Site Scripting Vulnerability",
+  "cve": "CVE-2014-4148",
+  "vendor": "Microsoft",
+  "product": "Windows",
+  "name": "Microsoft Windows Remote Code Execution Vulnerability",
+  "family": "windows",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-05-25",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "epss": 0.5985
+ },
+ {
+  "cve": "CVE-2023-21715",
+  "vendor": "Microsoft",
+  "product": "Office",
+  "name": "Microsoft Office Publisher Security Feature Bypass Vulnerability",
+  "family": "windows",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2023-02-14",
+  "cvss": 7.3,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+  "epss": 0.12011
+ },
+ {
+  "cve": "CVE-2019-1652",
+  "vendor": "Cisco",
+  "product": "Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers",
+  "name": "Cisco Small Business Routers Improper Input Validation Vulnerability",
+  "family": "network",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-03-03",
+  "cvss": 7.2,
+  "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.95923
+ },
+ {
+  "cve": "CVE-2022-23748",
+  "vendor": "Audinate",
+  "product": "Dante Discovery",
+  "name": "Dante Discovery Process Control Vulnerability",
   "family": "any",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2022-05-23",
-  "cvss": 8.2,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
-  "epss": 0.68082
+  "date_added": "2025-02-06",
+  "cvss": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "epss": 0.08397
  },
  {
-  "cve": "CVE-2021-21315",
-  "vendor": "Npm package",
-  "product": "System Information Library for Node.JS",
-  "name": "System Information Library for Node.JS Command Injection",
+  "cve": "CVE-2011-3402",
+  "vendor": "Microsoft",
+  "product": "Windows",
+  "name": "Microsoft Windows Remote Code Execution Vulnerability",
+  "family": "windows",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2025-10-06",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "epss": 0.7928
+ },
+ {
+  "cve": "CVE-2007-3010",
+  "vendor": "Alcatel",
+  "product": "OmniPCX Enterprise",
+  "name": "Alcatel OmniPCX Enterprise Remote Code Execution Vulnerability",
   "family": "any",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2022-01-18",
-  "cvss": 7.1,
-  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
-  "epss": 0.90675
+  "date_added": "2022-04-15",
+  "cvss": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.97385
  },
  {
-  "cve": "CVE-2020-11023",
-  "vendor": "JQuery",
-  "product": "JQuery",
-  "name": "JQuery Cross-Site Scripting (XSS) Vulnerability",
+  "cve": "CVE-2026-20700",
+  "vendor": "Apple",
+  "product": "Multiple Products",
+  "name": "Apple Multiple Buffer Overflow Vulnerability",
+  "family": "workstation",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-02-12",
+  "cvss": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.01654
+ },
+ {
+  "cve": "CVE-2015-5317",
+  "vendor": "Jenkins",
+  "product": "Jenkins User Interface (UI)",
+  "name": "Jenkins User Interface (UI) Information Disclosure Vulnerability",
   "family": "any",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2025-01-23",
-  "cvss": 6.9,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:L/A:N",
-  "epss": 0.84887
+  "date_added": "2023-05-12",
+  "cvss": 7.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "epss": 0.23003
+ },
+ {
+  "cve": "CVE-2023-36802",
+  "vendor": "Microsoft",
+  "product": "Streaming Service Proxy",
+  "name": "Microsoft Streaming Service Proxy Privilege Escalation Vulnerability",
+  "family": "windows",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2023-09-12",
+  "cvss": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+  "epss": 0.27909
+ },
+ {
+  "cve": "CVE-2017-6736",
+  "vendor": "Cisco",
+  "product": "IOS and IOS XE Software",
+  "name": "Cisco IOS and IOS XE Software SNMP Remote Code Execution Vulnerability",
+  "family": "network",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-03-03",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.70354
  },
  {
   "cve": "CVE-2026-84430",
@@ -1648,7 +1674,7 @@
   "date_added": "2026-10-16",
   "cvss": 5.4,
   "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H/E:P/RL:O/RC:C",
-  "epss": 0.01305
+  "epss": 0.01365
  },
  {
   "cve": "CVE-2026-21589",
@@ -2223,19 +2249,6 @@
   "epss": 0.99792
  },
  {
-  "cve": "CVE-2014-4148",
-  "vendor": "Microsoft",
-  "product": "Windows",
-  "name": "Microsoft Windows Remote Code Execution Vulnerability",
-  "family": "windows",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2022-05-25",
-  "cvss": 8.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "epss": 0.5985
- },
- {
   "cve": "CVE-2025-1316",
   "vendor": "Edimax",
   "product": "IC-7100 IP Camera",
@@ -2806,5 +2819,31 @@
   "cvss": 9.9,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
   "epss": 0.09014
+ },
+ {
+  "cve": "CVE-2026-109618",
+  "vendor": "PHP Group",
+  "product": "PHP",
+  "name": "PHP Memory Corruption Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-10-26",
+  "cvss": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "epss": 0.99999
+ },
+ {
+  "cve": "CVE-2026-109619",
+  "vendor": "PHP Group",
+  "product": "PHP",
+  "name": "PHP Stale Internal Request-State Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-10-26",
+  "cvss": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "epss": 0.99999
  }
 ]
