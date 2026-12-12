@@ -1,16 +1,9 @@
 {
- "fetched_at": "2026-12-11T00:15:12Z",
+ "fetched_at": "2026-12-12T00:34:09Z",
  "source": "https://api.msrc.microsoft.com/cvrf/v3.0/",
- "cve_count": 30,
- "patch_count": 197,
+ "cve_count": 29,
+ "patch_count": 199,
  "cves": {
-  "CVE-2011-3402": {
-   "document_id": null,
-   "document_title": "",
-   "patches": [],
-   "source": "live",
-   "note": "MSRC has no security update for this CVE."
-  },
   "CVE-2013-2551": {
    "document_id": null,
    "document_title": "",
@@ -1554,10 +1547,38 @@
    "source": "live",
    "note": ""
   },
-  "CVE-2023-21715": {
-   "document_id": "2023-Feb",
-   "document_title": "February 2023 Security Updates",
-   "patches": [],
+  "CVE-2023-36761": {
+   "document_id": "2023-Sep",
+   "document_title": "September 2023 Security Updates",
+   "patches": [
+    {
+     "kb": "KB5002483",
+     "products": [
+      "Microsoft Word 2013 RT Service Pack 1",
+      "Microsoft Word 2013 Service Pack 1 (32-bit editions)",
+      "Microsoft Word 2013 Service Pack 1 (64-bit editions)"
+     ],
+     "product_count": 3,
+     "fixed_builds": [
+      "15.0.5589.1001"
+     ],
+     "url": "https://www.microsoft.com/download/details.aspx?familyid=2ce878a9-ce0b-4429-a46e-b02af454a943",
+     "restart": "Maybe"
+    },
+    {
+     "kb": "KB5002497",
+     "products": [
+      "Microsoft Word 2016 (32-bit edition)",
+      "Microsoft Word 2016 (64-bit edition)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "16.0.5413.1000"
+     ],
+     "url": "https://www.microsoft.com/download/details.aspx?familyid=1959e218-784c-4240-90d2-3e24d77af4ca",
+     "restart": "Maybe"
+    }
+   ],
    "source": "live",
    "note": ""
   },
