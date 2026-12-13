@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-12T23:08:29Z",
- "as_of": "2026-12-12",
+ "fetched_at": "2026-12-13T22:53:19Z",
+ "as_of": "2026-12-13",
  "kev_catalog_version": "2026.12.11",
  "kev_count": 1826,
  "kev_released": "2026-12-11T20:18:40.5654Z",
- "epss_date": "2026-12-12",
+ "epss_date": "2026-12-13",
  "epss_count": 1857,
  "vulnrichment_count": 221,
  "pool_count": 221,
@@ -17,7 +17,8 @@
   "implementation_guidance": "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
   "msrc": "https://api.msrc.microsoft.com/cvrf/v3.0/"
  },
- "msrc_fetched_at": "2026-12-12T23:09:02Z",
- "msrc_cve_count": 29,
- "msrc_patch_count": 199
+ "msrc_fetched_at": "2026-12-13T22:54:02Z",
+ "msrc_cve_count": 28,
+ "msrc_patch_count": 207,
+ "estate_as_of": "2026-12-13"
 }
