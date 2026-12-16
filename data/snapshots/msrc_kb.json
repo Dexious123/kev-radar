@@ -1,16 +1,9 @@
 {
- "fetched_at": "2026-12-15T03:42:11Z",
+ "fetched_at": "2026-12-16T02:58:41Z",
  "source": "https://api.msrc.microsoft.com/cvrf/v3.0/",
- "cve_count": 27,
- "patch_count": 191,
+ "cve_count": 31,
+ "patch_count": 218,
  "cves": {
-  "CVE-2013-2551": {
-   "document_id": null,
-   "document_title": "",
-   "patches": [],
-   "source": "live",
-   "note": "MSRC has no security update for this CVE."
-  },
   "CVE-2014-4113": {
    "document_id": null,
    "document_title": "",
@@ -24,6 +17,59 @@
    "patches": [],
    "source": "live",
    "note": "MSRC has no security update for this CVE."
+  },
+  "CVE-2015-0071": {
+   "document_id": null,
+   "document_title": "",
+   "patches": [],
+   "source": "live",
+   "note": "MSRC has no security update for this CVE."
+  },
+  "CVE-2016-0151": {
+   "document_id": "2016-Apr",
+   "document_title": "April 2016 Security Updates",
+   "patches": [
+    {
+     "kb": "KB3146723",
+     "products": [
+      "Windows 8.1 for 32-bit systems",
+      "Windows 8.1 for x64-based systems",
+      "Windows RT 8.1",
+      "Windows Server 2012",
+      "Windows Server 2012 (Server Core installation)",
+      "Windows Server 2012 R2",
+      "Windows Server 2012 R2 (Server Core installation)"
+     ],
+     "product_count": 7,
+     "fixed_builds": [],
+     "url": "https://www.microsoft.com/downloads/details.aspx?familyid=4c09ca78-e142-4608-a4ee-a608942b888d",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB3147458",
+     "products": [
+      "Windows 10 Version 1511 for 32-bit Systems",
+      "Windows 10 Version 1511 for x64-based Systems"
+     ],
+     "product_count": 2,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB3147458",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB3147461",
+     "products": [
+      "Windows 10 for 32-bit Systems",
+      "Windows 10 for x64-based Systems"
+     ],
+     "product_count": 2,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB3147461",
+     "restart": "Yes"
+    }
+   ],
+   "source": "live",
+   "note": ""
   },
   "CVE-2016-0189": {
    "document_id": "2016-May",
@@ -170,151 +216,6 @@
    "source": "live",
    "note": ""
   },
-  "CVE-2017-0213": {
-   "document_id": "2017-May",
-   "document_title": "May 2017 Security Updates",
-   "patches": [
-    {
-     "kb": "KB4018556",
-     "products": [
-      "Windows Server 2008 for 32-bit Systems Service Pack 2",
-      "Windows Server 2008 for 32-bit Systems Service Pack 2 (Server Core installation)",
-      "Windows Server 2008 for Itanium-Based Systems Service Pack 2",
-      "Windows Server 2008 for x64-based Systems Service Pack 2",
-      "Windows Server 2008 for x64-based Systems Service Pack 2 (Server Core installation)"
-     ],
-     "product_count": 5,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4018556",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4019213",
-     "products": [
-      "Windows 8.1 for 32-bit systems",
-      "Windows 8.1 for x64-based systems",
-      "Windows Server 2012 R2",
-      "Windows Server 2012 R2 (Server Core installation)"
-     ],
-     "product_count": 4,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4019213",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4019214",
-     "products": [
-      "Windows Server 2012",
-      "Windows Server 2012 (Server Core installation)"
-     ],
-     "product_count": 2,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4019214",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4019215",
-     "products": [
-      "Windows 8.1 for 32-bit systems",
-      "Windows 8.1 for x64-based systems",
-      "Windows RT 8.1",
-      "Windows Server 2012 R2",
-      "Windows Server 2012 R2 (Server Core installation)"
-     ],
-     "product_count": 5,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4019215",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4019216",
-     "products": [
-      "Windows Server 2012",
-      "Windows Server 2012 (Server Core installation)"
-     ],
-     "product_count": 2,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4019216",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4019263",
-     "products": [
-      "Windows 7 for 32-bit Systems Service Pack 1",
-      "Windows 7 for x64-based Systems Service Pack 1",
-      "Windows Server 2008 R2 for Itanium-Based Systems Service Pack 1",
-      "Windows Server 2008 R2 for x64-based Systems Service Pack 1",
-      "Windows Server 2008 R2 for x64-based Systems Service Pack 1 (Server Core installation)"
-     ],
-     "product_count": 5,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4019263",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4019264",
-     "products": [
-      "Windows 7 for 32-bit Systems Service Pack 1",
-      "Windows 7 for x64-based Systems Service Pack 1",
-      "Windows Server 2008 R2 for Itanium-Based Systems Service Pack 1",
-      "Windows Server 2008 R2 for x64-based Systems Service Pack 1",
-      "Windows Server 2008 R2 for x64-based Systems Service Pack 1 (Server Core installation)"
-     ],
-     "product_count": 5,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4019264",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4019472",
-     "products": [
-      "Windows 10 Version 1607 for 32-bit Systems",
-      "Windows 10 Version 1607 for x64-based Systems",
-      "Windows Server 2016",
-      "Windows Server 2016  (Server Core installation)"
-     ],
-     "product_count": 4,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4019472",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4019473",
-     "products": [
-      "Windows 10 Version 1511 for 32-bit Systems",
-      "Windows 10 Version 1511 for x64-based Systems"
-     ],
-     "product_count": 2,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4019473",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4019474",
-     "products": [
-      "Windows 10 for 32-bit Systems",
-      "Windows 10 for x64-based Systems"
-     ],
-     "product_count": 2,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4019474",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4038788",
-     "products": [
-      "Windows 10 Version 1703 for 32-bit Systems",
-      "Windows 10 Version 1703 for x64-based Systems"
-     ],
-     "product_count": 2,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4038788",
-     "restart": "Yes"
-    }
-   ],
-   "source": "live",
-   "note": ""
-  },
   "CVE-2018-0802": {
    "document_id": "2018-Jan",
    "document_title": "January 2018 Security Updates",
@@ -411,53 +312,12 @@
    "source": "live",
    "note": ""
   },
-  "CVE-2019-1215": {
-   "document_id": "2019-Sep",
-   "document_title": "September 2019 Security Updates",
+  "CVE-2018-8120": {
+   "document_id": "2018-May",
+   "document_title": "May 2018 Security Updates",
    "patches": [
     {
-     "kb": "KB4512578",
-     "products": [
-      "Windows 10 Version 1809 for 32-bit Systems",
-      "Windows 10 Version 1809 for x64-based Systems",
-      "Windows 10 Version 1809 for ARM64-based Systems",
-      "Windows Server 2019",
-      "Windows Server 2019 (Server Core installation)"
-     ],
-     "product_count": 5,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4512578",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4515384",
-     "products": [
-      "Windows 10 Version 1903 for 32-bit Systems",
-      "Windows 10 Version 1903 for x64-based Systems",
-      "Windows 10 Version 1903 for ARM64-based Systems",
-      "Windows Server, version 1903 (Server Core installation)"
-     ],
-     "product_count": 4,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4515384",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4516026",
-     "products": [
-      "Windows Server 2008 for 32-bit Systems Service Pack 2",
-      "Windows Server 2008 for 32-bit Systems Service Pack 2 (Server Core installation)",
-      "Windows Server 2008 for Itanium-Based Systems Service Pack 2",
-      "Windows Server 2008 for x64-based Systems Service Pack 2",
-      "Windows Server 2008 for x64-based Systems Service Pack 2 (Server Core installation)"
-     ],
-     "product_count": 5,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516026",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4516033",
+     "kb": "KB4103712",
      "products": [
       "Windows 7 for 32-bit Systems Service Pack 1",
       "Windows 7 for x64-based Systems Service Pack 1",
@@ -467,24 +327,25 @@
      ],
      "product_count": 5,
      "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516033",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103712",
      "restart": "Yes"
     },
     {
-     "kb": "KB4516044",
+     "kb": "KB4103718",
      "products": [
-      "Windows 10 Version 1607 for 32-bit Systems",
-      "Windows 10 Version 1607 for x64-based Systems",
-      "Windows Server 2016",
-      "Windows Server 2016 (Server Core installation)"
+      "Windows 7 for 32-bit Systems Service Pack 1",
+      "Windows 7 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for Itanium-Based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1 (Server Core installation)"
      ],
-     "product_count": 4,
+     "product_count": 5,
      "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516044",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103718",
      "restart": "Yes"
     },
     {
-     "kb": "KB4516051",
+     "kb": "KB4131188",
      "products": [
       "Windows Server 2008 for 32-bit Systems Service Pack 2",
       "Windows Server 2008 for 32-bit Systems Service Pack 2 (Server Core installation)",
@@ -494,46 +355,33 @@
      ],
      "product_count": 5,
      "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516051",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4131188",
      "restart": "Yes"
-    },
+    }
+   ],
+   "source": "live",
+   "note": ""
+  },
+  "CVE-2018-8174": {
+   "document_id": "2018-May",
+   "document_title": "May 2018 Security Updates",
+   "patches": [
     {
-     "kb": "KB4516055",
+     "kb": "KB4103712",
      "products": [
-      "Windows Server 2012",
-      "Windows Server 2012 (Server Core installation)"
+      "Windows 7 for 32-bit Systems Service Pack 1",
+      "Windows 7 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for Itanium-Based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1 (Server Core installation)"
      ],
-     "product_count": 2,
+     "product_count": 5,
      "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516055",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103712",
      "restart": "Yes"
     },
     {
-     "kb": "KB4516058",
-     "products": [
-      "Windows 10 Version 1803 for 32-bit Systems",
-      "Windows 10 Version 1803 for x64-based Systems",
-      "Windows Server, version 1803  (Server Core Installation)",
-      "Windows 10 Version 1803 for ARM64-based Systems"
-     ],
-     "product_count": 4,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516058",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4516062",
-     "products": [
-      "Windows Server 2012",
-      "Windows Server 2012 (Server Core installation)"
-     ],
-     "product_count": 2,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516062",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB4516064",
+     "kb": "KB4103715",
      "products": [
       "Windows 8.1 for 32-bit systems",
       "Windows 8.1 for x64-based systems",
@@ -542,11 +390,22 @@
      ],
      "product_count": 4,
      "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516064",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103715",
      "restart": "Yes"
     },
     {
-     "kb": "KB4516065",
+     "kb": "KB4103716",
+     "products": [
+      "Windows 10 for 32-bit Systems",
+      "Windows 10 for x64-based Systems"
+     ],
+     "product_count": 2,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103716",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4103718",
      "products": [
       "Windows 7 for 32-bit Systems Service Pack 1",
       "Windows 7 for x64-based Systems Service Pack 1",
@@ -556,96 +415,355 @@
      ],
      "product_count": 5,
      "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516065",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103718",
      "restart": "Yes"
     },
     {
-     "kb": "KB4516066",
+     "kb": "KB4103721",
      "products": [
-      "Windows 10 Version 1709 for 32-bit Systems",
-      "Windows 10 Version 1709 for x64-based Systems",
-      "Windows 10 Version 1709 for ARM64-based Systems"
+      "Windows 10 Version 1803 for 32-bit Systems",
+      "Windows 10 Version 1803 for x64-based Systems",
+      "Windows Server, version 1803  (Server Core Installation)"
      ],
      "product_count": 3,
      "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516066",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103721",
      "restart": "Yes"
     },
     {
-     "kb": "KB4516067",
+     "kb": "KB4103723",
+     "products": [
+      "Windows 10 Version 1607 for 32-bit Systems",
+      "Windows 10 Version 1607 for x64-based Systems",
+      "Windows Server 2016",
+      "Windows Server 2016  (Server Core installation)"
+     ],
+     "product_count": 4,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103723",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4103725",
      "products": [
       "Windows 8.1 for 32-bit systems",
       "Windows 8.1 for x64-based systems",
+      "Windows RT 8.1",
       "Windows Server 2012 R2",
-      "Windows Server 2012 R2 (Server Core installation)",
-      "Windows RT 8.1"
+      "Windows Server 2012 R2 (Server Core installation)"
      ],
      "product_count": 5,
      "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516067",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103725",
      "restart": "Yes"
     },
     {
-     "kb": "KB4516068",
+     "kb": "KB4103726",
+     "products": [
+      "Windows Server 2012",
+      "Windows Server 2012 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103726",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4103727",
+     "products": [
+      "Windows Server, version 1709  (Server Core Installation)",
+      "Windows 10 Version 1709 for 32-bit Systems",
+      "Windows 10 Version 1709 for x64-based Systems"
+     ],
+     "product_count": 3,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103727",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4103730",
+     "products": [
+      "Windows Server 2012",
+      "Windows Server 2012 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103730",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4103731",
      "products": [
       "Windows 10 Version 1703 for 32-bit Systems",
       "Windows 10 Version 1703 for x64-based Systems"
      ],
      "product_count": 2,
      "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516068",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4103731",
      "restart": "Yes"
     },
     {
-     "kb": "KB4516070",
+     "kb": "KB4134651",
      "products": [
-      "Windows 10 for 32-bit Systems",
-      "Windows 10 for x64-based Systems"
+      "Windows Server 2008 for 32-bit Systems Service Pack 2",
+      "Windows Server 2008 for 32-bit Systems Service Pack 2 (Server Core installation)",
+      "Windows Server 2008 for Itanium-Based Systems Service Pack 2",
+      "Windows Server 2008 for x64-based Systems Service Pack 2",
+      "Windows Server 2008 for x64-based Systems Service Pack 2 (Server Core installation)"
      ],
-     "product_count": 2,
+     "product_count": 5,
      "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4516070",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4134651",
      "restart": "Yes"
     }
    ],
    "source": "live",
    "note": ""
   },
-  "CVE-2021-1732": {
-   "document_id": "2021-Feb",
-   "document_title": "February 2021 Security Updates",
+  "CVE-2019-0803": {
+   "document_id": "2019-Apr",
+   "document_title": "April 2019 Security Updates",
    "patches": [
     {
-     "kb": "KB4601315",
+     "kb": "KB4493441",
      "products": [
-      "Windows 10 Version 1909 for 32-bit Systems",
-      "Windows 10 Version 1909 for x64-based Systems",
-      "Windows 10 Version 1909 for ARM64-based Systems",
-      "Windows Server, version 1909 (Server Core installation)"
+      "Windows 10 Version 1709 for 32-bit Systems",
+      "Windows 10 Version 1709 for x64-based Systems",
+      "Windows 10 Version 1709 for ARM64-based Systems",
+      "Windows Server, version 1709  (Server Core Installation)"
      ],
      "product_count": 4,
      "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4601315",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493441",
      "restart": "Yes"
     },
     {
-     "kb": "KB4601319",
+     "kb": "KB4493446",
      "products": [
+      "Windows 8.1 for 32-bit systems",
+      "Windows 8.1 for x64-based systems",
+      "Windows RT 8.1",
+      "Windows Server 2012 R2",
+      "Windows Server 2012 R2 (Server Core installation)"
+     ],
+     "product_count": 5,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493446",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493448",
+     "products": [
+      "Windows 7 for 32-bit Systems Service Pack 1",
+      "Windows 7 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for Itanium-Based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1 (Server Core installation)"
+     ],
+     "product_count": 5,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493448",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493450",
+     "products": [
+      "Windows Server 2012",
+      "Windows Server 2012 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493450",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493451",
+     "products": [
+      "Windows Server 2012",
+      "Windows Server 2012 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493451",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493458",
+     "products": [
+      "Windows Server 2008 for 32-bit Systems Service Pack 2",
+      "Windows Server 2008 for 32-bit Systems Service Pack 2 (Server Core installation)",
+      "Windows Server 2008 for Itanium-Based Systems Service Pack 2",
+      "Windows Server 2008 for x64-based Systems Service Pack 2",
+      "Windows Server 2008 for x64-based Systems Service Pack 2 (Server Core installation)"
+     ],
+     "product_count": 5,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493458",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493464",
+     "products": [
+      "Windows 10 Version 1803 for 32-bit Systems",
+      "Windows 10 Version 1803 for x64-based Systems",
+      "Windows Server, version 1803  (Server Core Installation)",
+      "Windows 10 Version 1803 for ARM64-based Systems"
+     ],
+     "product_count": 4,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493464",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493467",
+     "products": [
+      "Windows 8.1 for 32-bit systems",
+      "Windows 8.1 for x64-based systems",
+      "Windows Server 2012 R2",
+      "Windows Server 2012 R2 (Server Core installation)"
+     ],
+     "product_count": 4,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493467",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493470",
+     "products": [
+      "Windows 10 Version 1607 for 32-bit Systems",
+      "Windows 10 Version 1607 for x64-based Systems",
+      "Windows Server 2016",
+      "Windows Server 2016  (Server Core installation)"
+     ],
+     "product_count": 4,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493470",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493471",
+     "products": [
+      "Windows Server 2008 for 32-bit Systems Service Pack 2",
+      "Windows Server 2008 for 32-bit Systems Service Pack 2 (Server Core installation)",
+      "Windows Server 2008 for Itanium-Based Systems Service Pack 2",
+      "Windows Server 2008 for x64-based Systems Service Pack 2",
+      "Windows Server 2008 for x64-based Systems Service Pack 2 (Server Core installation)"
+     ],
+     "product_count": 5,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493471",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493472",
+     "products": [
+      "Windows 7 for 32-bit Systems Service Pack 1",
+      "Windows 7 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for Itanium-Based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1 (Server Core installation)"
+     ],
+     "product_count": 5,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493472",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493474",
+     "products": [
+      "Windows 10 Version 1703 for 32-bit Systems",
+      "Windows 10 Version 1703 for x64-based Systems"
+     ],
+     "product_count": 2,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493474",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493475",
+     "products": [
+      "Windows 10 for 32-bit Systems",
+      "Windows 10 for x64-based Systems"
+     ],
+     "product_count": 2,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493475",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB4493509",
+     "products": [
+      "Windows 10 Version 1809 for 32-bit Systems",
+      "Windows 10 Version 1809 for x64-based Systems",
+      "Windows 10 Version 1809 for ARM64-based Systems",
+      "Windows Server 2019",
+      "Windows Server 2019  (Server Core installation)"
+     ],
+     "product_count": 5,
+     "fixed_builds": [],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4493509",
+     "restart": "Yes"
+    }
+   ],
+   "source": "live",
+   "note": ""
+  },
+  "CVE-2021-1675": {
+   "document_id": "2021-Jun",
+   "document_title": "June 2021 Security Updates",
+   "patches": [
+    {
+     "kb": "KB5003635",
+     "products": [
+      "Windows 10 Version 1909 for 32-bit Systems",
+      "Windows 10 Version 1909 for x64-based Systems",
+      "Windows 10 Version 1909 for ARM64-based Systems"
+     ],
+     "product_count": 3,
+     "fixed_builds": [
+      "10.0.18363.1621"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003635",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5003637",
+     "products": [
+      "Windows 10 Version 21H1 for x64-based Systems",
+      "Windows 10 Version 21H1 for ARM64-based Systems",
+      "Windows 10 Version 21H1 for 32-bit Systems",
       "Windows 10 Version 2004 for 32-bit Systems",
       "Windows 10 Version 2004 for ARM64-based Systems",
       "Windows 10 Version 2004 for x64-based Systems",
       "Windows Server, version 2004 (Server Core installation)",
-      "Windows 10 Version 20H2 for 32-bit Systems",
-      "Windows 10 Version 20H2 for ARM64-based Systems",
-      "Windows Server, version 20H2 (Server Core Installation)"
+      "Windows 10 Version 20H2 for 32-bit Systems"
      ],
-     "product_count": 7,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4601319",
+     "product_count": 10,
+     "fixed_builds": [
+      "10.0.19043.1052",
+      "10.0.19041.1052",
+      "10.0.19042.1052"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003637",
      "restart": "Yes"
     },
     {
-     "kb": "KB4601345",
+     "kb": "KB5003638",
+     "products": [
+      "Windows 10 Version 1607 for 32-bit Systems",
+      "Windows 10 Version 1607 for x64-based Systems",
+      "Windows Server 2016",
+      "Windows Server 2016 (Server Core installation)"
+     ],
+     "product_count": 4,
+     "fixed_builds": [
+      "10.0.14393.4467"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003638",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5003646",
      "products": [
       "Windows 10 Version 1809 for 32-bit Systems",
       "Windows 10 Version 1809 for x64-based Systems",
@@ -654,20 +772,140 @@
       "Windows Server 2019 (Server Core installation)"
      ],
      "product_count": 5,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4601345",
+     "fixed_builds": [
+      "10.0.17763.1999"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003646",
      "restart": "Yes"
     },
     {
-     "kb": "KB4601354",
+     "kb": "KB5003661",
      "products": [
-      "Windows 10 Version 1803 for 32-bit Systems",
-      "Windows 10 Version 1803 for x64-based Systems",
-      "Windows 10 Version 1803 for ARM64-based Systems"
+      "Windows Server 2008 for 32-bit Systems Service Pack 2",
+      "Windows Server 2008 for 32-bit Systems Service Pack 2 (Server Core installation)",
+      "Windows Server 2008 for x64-based Systems Service Pack 2",
+      "Windows Server 2008 for x64-based Systems Service Pack 2 (Server Core installation)"
      ],
-     "product_count": 3,
-     "fixed_builds": [],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB4601354",
+     "product_count": 4,
+     "fixed_builds": [
+      "6.0.6003.21137"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003661",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5003667",
+     "products": [
+      "Windows 7 for 32-bit Systems Service Pack 1",
+      "Windows 7 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1 (Server Core installation)"
+     ],
+     "product_count": 4,
+     "fixed_builds": [
+      "6.1.7601.25632"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003667",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5003671",
+     "products": [
+      "Windows 8.1 for 32-bit systems",
+      "Windows 8.1 for x64-based systems",
+      "Windows Server 2012 R2",
+      "Windows Server 2012 R2 (Server Core installation)",
+      "Windows RT 8.1"
+     ],
+     "product_count": 5,
+     "fixed_builds": [
+      "6.3.9600.20045"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003671",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5003681",
+     "products": [
+      "Windows 8.1 for 32-bit systems",
+      "Windows 8.1 for x64-based systems",
+      "Windows Server 2012 R2",
+      "Windows Server 2012 R2 (Server Core installation)"
+     ],
+     "product_count": 4,
+     "fixed_builds": [
+      "6.3.9600.20044"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003681",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5003687",
+     "products": [
+      "Windows 10 for 32-bit Systems",
+      "Windows 10 for x64-based Systems"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.10240.18967"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003687",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5003694",
+     "products": [
+      "Windows 7 for 32-bit Systems Service Pack 1",
+      "Windows 7 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1 (Server Core installation)"
+     ],
+     "product_count": 4,
+     "fixed_builds": [
+      "6.1.7601.25632"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003694",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5003695",
+     "products": [
+      "Windows Server 2008 for 32-bit Systems Service Pack 2",
+      "Windows Server 2008 for 32-bit Systems Service Pack 2 (Server Core installation)",
+      "Windows Server 2008 for x64-based Systems Service Pack 2",
+      "Windows Server 2008 for x64-based Systems Service Pack 2 (Server Core installation)"
+     ],
+     "product_count": 4,
+     "fixed_builds": [
+      "6.0.6003.21137"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003695",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5003696",
+     "products": [
+      "Windows Server 2012",
+      "Windows Server 2012 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "6.2.9200.23372"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003696",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5003697",
+     "products": [
+      "Windows Server 2012",
+      "Windows Server 2012 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "6.2.9200.23372"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003697",
      "restart": "Yes"
     }
    ],
@@ -826,6 +1064,34 @@
       "6.2.9200.23372"
      ],
      "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5003697",
+     "restart": "Yes"
+    }
+   ],
+   "source": "live",
+   "note": ""
+  },
+  "CVE-2021-34473": {
+   "document_id": "2021-Jul",
+   "document_title": "July 2021 Security Updates",
+   "patches": [
+    {
+     "kb": "KB5001779",
+     "products": [
+      "Microsoft Exchange Server 2013 Cumulative Update 23",
+      "Microsoft Exchange Server 2019 Cumulative Update 9",
+      "Microsoft Exchange Server 2016 Cumulative Update 20",
+      "Microsoft Exchange Server 2016 Cumulative Update 19",
+      "Microsoft Exchange Server 2019 Cumulative Update 8"
+     ],
+     "product_count": 5,
+     "fixed_builds": [
+      "15.00.1497.015",
+      "15.02.0858.010",
+      "15.01.2242.008",
+      "15.01.2176.012",
+      "15.02.0792.013"
+     ],
+     "url": "http://www.microsoft.com/download/details.aspx?familyid=f827ff3b-194c-4470-aa8f-6cedc0d95d07",
      "restart": "Yes"
     }
    ],
@@ -1547,43 +1813,12 @@
    "source": "live",
    "note": ""
   },
-  "CVE-2024-30051": {
-   "document_id": "2024-May",
-   "document_title": "May 2024 Security Updates",
+  "CVE-2024-21412": {
+   "document_id": "2024-Feb",
+   "document_title": "February 2024 Security Updates",
    "patches": [
     {
-     "kb": "KB5037763",
-     "products": [
-      "Windows 10 Version 1607 for 32-bit Systems",
-      "Windows 10 Version 1607 for x64-based Systems",
-      "Windows Server 2016",
-      "Windows Server 2016 (Server Core installation)"
-     ],
-     "product_count": 4,
-     "fixed_builds": [
-      "10.0.14393.6981"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5037763",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5037765",
-     "products": [
-      "Windows 10 Version 1809 for 32-bit Systems",
-      "Windows 10 Version 1809 for x64-based Systems",
-      "Windows 10 Version 1809 for ARM64-based Systems",
-      "Windows Server 2019",
-      "Windows Server 2019 (Server Core installation)"
-     ],
-     "product_count": 5,
-     "fixed_builds": [
-      "10.0.17763.5820"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5037765",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5037768",
+     "kb": "KB5034763",
      "products": [
       "Windows 10 Version 21H2 for 32-bit Systems",
       "Windows 10 Version 21H2 for ARM64-based Systems",
@@ -1594,27 +1829,14 @@
      ],
      "product_count": 6,
      "fixed_builds": [
-      "10.0.19044.4412",
-      "10.0.19045.4412"
+      "10.0.19044.4046",
+      "10.0.19045.4046"
      ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5037768",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5034763",
      "restart": "Yes"
     },
     {
-     "kb": "KB5037770",
-     "products": [
-      "Windows 11 version 21H2 for x64-based Systems",
-      "Windows 11 version 21H2 for ARM64-based Systems"
-     ],
-     "product_count": 2,
-     "fixed_builds": [
-      "10.0.22000.2960"
-     ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5037770",
-     "restart": "Yes"
-    },
-    {
-     "kb": "KB5037771",
+     "kb": "KB5034765",
      "products": [
       "Windows 11 Version 22H2 for ARM64-based Systems",
       "Windows 11 Version 22H2 for x64-based Systems",
@@ -1623,49 +1845,64 @@
      ],
      "product_count": 4,
      "fixed_builds": [
-      "10.0.22621.3593",
-      "10.0.22631.3593"
+      "10.0.22621.3155",
+      "10.0.22631.3155"
      ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5037771",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5034765",
      "restart": "Yes"
     },
     {
-     "kb": "KB5037782",
+     "kb": "KB5034766",
      "products": [
-      "Windows Server 2022",
-      "Windows Server 2022 (Server Core installation)"
+      "Windows 11 version 21H2 for ARM64-based Systems",
+      "Windows 11 version 21H2 for x64-based Systems"
      ],
      "product_count": 2,
      "fixed_builds": [
-      "10.0.20348.2461"
+      "10.0.22000.2777"
      ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5037782",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5034766",
      "restart": "Yes"
     },
     {
-     "kb": "KB5037788",
+     "kb": "KB5034768",
      "products": [
-      "Windows 10 for 32-bit Systems",
-      "Windows 10 for x64-based Systems"
+      "Windows 10 Version 1809 for ARM64-based Systems",
+      "Windows Server 2019",
+      "Windows 10 Version 1809 for x64-based Systems",
+      "Windows 10 Version 1809 for 32-bit Systems",
+      "Windows Server 2019 (Server Core installation)"
      ],
-     "product_count": 2,
+     "product_count": 5,
      "fixed_builds": [
-      "10.0.10240.20651"
+      "10.0.17763.5458"
      ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5037788",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5034768",
      "restart": "Yes"
     },
     {
-     "kb": "KB5037848",
+     "kb": "KB5034769",
      "products": [
-      "Windows Server 2022",
-      "Windows Server 2022 (Server Core installation)"
+      "Windows Server 2022, 23H2 Edition (Server Core installation)"
+     ],
+     "product_count": 1,
+     "fixed_builds": [
+      "10.0.25398.709"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5034769",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5034770",
+     "products": [
+      "Windows Server 2022 (Server Core installation)",
+      "Windows Server 2022"
      ],
      "product_count": 2,
      "fixed_builds": [
-      "10.0.20348.2458"
+      "10.0.20348.2322"
      ],
-     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5037848",
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5034770",
      "restart": "Yes"
     }
    ],
@@ -2008,7 +2245,202 @@
    "source": "live",
    "note": ""
   },
-  "CVE-2025-49706": {
+  "CVE-2025-24990": {
+   "document_id": "2025-Oct",
+   "document_title": "October 2025 Security Updates",
+   "patches": [
+    {
+     "kb": "KB5066586",
+     "products": [
+      "Windows 10 Version 1809 for x64-based Systems",
+      "Windows Server 2019",
+      "Windows Server 2019 (Server Core installation)"
+     ],
+     "product_count": 3,
+     "fixed_builds": [
+      "10.0.17763.7919"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066586",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066780",
+     "products": [
+      "Windows Server 2022, 23H2 Edition (Server Core installation)"
+     ],
+     "product_count": 1,
+     "fixed_builds": [
+      "10.0.25398.1913"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066780",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066782",
+     "products": [
+      "Windows Server 2022",
+      "Windows Server 2022 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.20348.4294"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066782",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066791",
+     "products": [
+      "Windows 10 Version 21H2 for x64-based Systems",
+      "Windows 10 Version 22H2 for x64-based Systems"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.19044.6456",
+      "10.0.19045.6456"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066791",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066793",
+     "products": [
+      "Windows 11 Version 22H2 for x64-based Systems",
+      "Windows 11 Version 23H2 for x64-based Systems"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.22621.6060",
+      "10.0.22631.6060"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066793",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066835",
+     "products": [
+      "Windows 11 Version 25H2 for x64-based Systems",
+      "Windows Server 2025 (Server Core installation)",
+      "Windows 11 Version 24H2 for x64-based Systems",
+      "Windows Server 2025"
+     ],
+     "product_count": 4,
+     "fixed_builds": [
+      "10.0.26200.6899",
+      "10.0.26100.6899"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066835",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066836",
+     "products": [
+      "Windows 10 Version 1607 for x64-based Systems",
+      "Windows Server 2016",
+      "Windows Server 2016 (Server Core installation)"
+     ],
+     "product_count": 3,
+     "fixed_builds": [
+      "10.0.14393.8519"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066836",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066837",
+     "products": [
+      "Windows 10 for x64-based Systems"
+     ],
+     "product_count": 1,
+     "fixed_builds": [
+      "10.0.10240.21161"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066837",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066872",
+     "products": [
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "6.1.7601.27974"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066872",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066873",
+     "products": [
+      "Windows Server 2012 R2",
+      "Windows Server 2012 R2 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "6.3.9600.22824"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066873",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066874",
+     "products": [
+      "Windows Server 2008 for x64-based Systems Service Pack 2",
+      "Windows Server 2008 for x64-based Systems Service Pack 2 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "6.0.6003.23571"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066874",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066875",
+     "products": [
+      "Windows Server 2012",
+      "Windows Server 2012 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "6.2.9200.25722"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066875",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066876",
+     "products": [
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1",
+      "Windows Server 2008 R2 for x64-based Systems Service Pack 1 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "6.1.7601.27974"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066876",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5066877",
+     "products": [
+      "Windows Server 2008 for x64-based Systems Service Pack 2",
+      "Windows Server 2008 for x64-based Systems Service Pack 2 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "6.0.6003.23571"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5066877",
+     "restart": "Yes"
+    }
+   ],
+   "source": "live",
+   "note": ""
+  },
+  "CVE-2025-49704": {
    "document_id": "2025-Jul",
    "document_title": "July 2025 Security Updates",
    "patches": [
@@ -2034,18 +2466,6 @@
       "16.0.5508.1000"
      ],
      "url": "https://www.microsoft.com/en-us/download/details.aspx?id=108257",
-     "restart": "Maybe"
-    },
-    {
-     "kb": "KB5002751",
-     "products": [
-      "Microsoft SharePoint Server Subscription Edition"
-     ],
-     "product_count": 1,
-     "fixed_builds": [
-      "16.0.18526.20424"
-     ],
-     "url": "https://www.microsoft.com/en-us/download/details.aspx?id=108262",
      "restart": "Maybe"
     }
    ],

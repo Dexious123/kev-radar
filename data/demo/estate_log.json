@@ -1,54 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "days": [
-  {
-   "date": "2026-11-16",
-   "fixed": [
-    {
-     "cve": "CVE-2026-87886",
-     "host": "hl-claims-ws-011.lab.invalid",
-     "owner": "Noah Berger"
-    },
-    {
-     "cve": "CVE-2021-30657",
-     "host": "hl-claims-ws-052.lab.invalid",
-     "owner": "Hannah Brooks"
-    },
-    {
-     "cve": "CVE-2026-116606",
-     "host": "hl-edge-fw-026.lab.invalid",
-     "owner": "Jonah Reid"
-    },
-    {
-     "cve": "CVE-2026-87491",
-     "host": "hl-pay-ws-048.lab.invalid",
-     "owner": "Priya Shah"
-    },
-    {
-     "cve": "CVE-2026-119977",
-     "host": "hl-pay-srv-031.lab.invalid",
-     "owner": "Luis Ortega"
-    }
-   ],
-   "new_kev": [],
-   "discovered": [
-    {
-     "cve": "CVE-2026-81928",
-     "host": "hl-corp-ws-019.lab.invalid"
-    },
-    {
-     "cve": "CVE-2026-84325",
-     "host": "hl-claims-ws-006.lab.invalid"
-    }
-   ],
-   "reopened": [
-    {
-     "cve": "CVE-2026-42018",
-     "host": "hl-edge-fw-004.lab.invalid"
-    }
-   ]
-  },
   {
    "date": "2026-11-17",
    "fixed": [
@@ -1597,6 +1550,83 @@
     {
      "cve": "CVE-2026-81928",
      "host": "hl-pay-srv-005.lab.invalid"
+    }
+   ],
+   "reopened": []
+  },
+  {
+   "date": "2026-12-16",
+   "fixed": [
+    {
+     "cve": "CVE-2026-136858",
+     "host": "hl-corp-ws-050.lab.invalid",
+     "owner": "Hannah Brooks"
+    },
+    {
+     "cve": "CVE-2026-75627",
+     "host": "hl-corp-ws-018.lab.invalid",
+     "owner": "Sofia Almeida"
+    },
+    {
+     "cve": "CVE-2026-0342",
+     "host": "hl-edge-rtr-003.lab.invalid",
+     "owner": "Owen Park"
+    },
+    {
+     "cve": "CVE-2025-1316",
+     "host": "hl-claims-ws-013.lab.invalid",
+     "owner": "Noah Berger"
+    },
+    {
+     "cve": "CVE-2026-84334",
+     "host": "hl-portal-ws-012.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2026-145693",
+     "host": "hl-pay-ws-064.lab.invalid",
+     "owner": "Priya Shah"
+    },
+    {
+     "cve": "CVE-2026-147577",
+     "host": "hl-edge-fw-028.lab.invalid",
+     "owner": "Jonah Reid"
+    }
+   ],
+   "new_kev": [
+    {
+     "cve": "CVE-2026-123903",
+     "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+     "vendor": "Broadcom",
+     "product": "VMware vCenter Server",
+     "hosts": [
+      "hl-pay-lnx-033.lab.invalid",
+      "hl-pay-lnx-060.lab.invalid",
+      "hl-portal-cld-008.lab.invalid",
+      "hl-portal-cld-017.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-142119",
+     "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+     "vendor": "ONLYOFFICE",
+     "product": "Workspace",
+     "hosts": [
+      "hl-id-cld-014.lab.invalid",
+      "hl-corp-ws-039.lab.invalid",
+      "hl-portal-cld-015.lab.invalid",
+      "hl-corp-srv-032.lab.invalid"
+     ]
+    }
+   ],
+   "discovered": [
+    {
+     "cve": "CVE-2026-84358",
+     "host": "hl-claims-ws-030.lab.invalid"
+    },
+    {
+     "cve": "CVE-2026-84352",
+     "host": "hl-corp-ws-017.lab.invalid"
     }
    ],
    "reopened": []

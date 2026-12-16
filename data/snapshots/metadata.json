@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-15T03:41:28Z",
- "as_of": "2026-12-15",
- "kev_catalog_version": "2026.12.11",
- "kev_count": 1826,
- "kev_released": "2026-12-11T20:18:40.5654Z",
- "epss_date": "2026-12-14",
- "epss_count": 1857,
- "vulnrichment_count": 221,
- "pool_count": 221,
+ "fetched_at": "2026-12-16T02:58:08Z",
+ "as_of": "2026-12-16",
+ "kev_catalog_version": "2026.12.15",
+ "kev_count": 1828,
+ "kev_released": "2026-12-15T17:48:53.3599Z",
+ "epss_date": "2026-12-15",
+ "epss_count": 1859,
+ "vulnrichment_count": 222,
+ "pool_count": 222,
  "previous_snapshot": "The first previous snapshot is the catalog with entries added in the last 7 days removed, so the diff matches that window. The daily workflow copies the prior kev.json over it before each refresh.",
  "sources": {
   "kev": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
@@ -17,8 +17,8 @@
   "implementation_guidance": "https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk",
   "msrc": "https://api.msrc.microsoft.com/cvrf/v3.0/"
  },
- "msrc_fetched_at": "2026-12-15T03:42:11Z",
- "msrc_cve_count": 27,
- "msrc_patch_count": 191,
- "estate_as_of": "2026-12-15"
+ "msrc_fetched_at": "2026-12-16T02:58:41Z",
+ "msrc_cve_count": 31,
+ "msrc_patch_count": 218,
+ "estate_as_of": "2026-12-16"
 }
