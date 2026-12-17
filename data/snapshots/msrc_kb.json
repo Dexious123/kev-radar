@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-16T17:59:57Z",
+ "fetched_at": "2026-12-17T14:25:27Z",
  "source": "https://api.msrc.microsoft.com/cvrf/v3.0/",
- "cve_count": 31,
- "patch_count": 218,
+ "cve_count": 32,
+ "patch_count": 226,
  "cves": {
   "CVE-2014-4113": {
    "document_id": null,
@@ -2864,6 +2864,137 @@
    "document_id": "2026-Dec",
    "document_title": "December 2026 Security Updates",
    "patches": [],
+   "source": "live",
+   "note": ""
+  },
+  "CVE-2026-145705": {
+   "document_id": "2026-Dec",
+   "document_title": "December 2026 Security Updates",
+   "patches": [
+    {
+     "kb": "KB5133464",
+     "products": [
+      "Windows Server 2022",
+      "Windows Server 2022 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.20348.6016"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5133464",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5134633",
+     "products": [
+      "Windows Server 2025",
+      "Windows Server 2025 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.26100.33917"
+     ],
+     "url": "",
+     "restart": "No"
+    },
+    {
+     "kb": "KB5134635",
+     "products": [
+      "Windows Server 2025",
+      "Windows Server 2025 (Server Core installation)"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.26100.34029"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134635",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5134640",
+     "products": [
+      "Windows 10 Version 1809 for 32-bit Systems",
+      "Windows 10 Version 1809 for x64-based Systems",
+      "Windows Server 2019",
+      "Windows Server 2019 (Server Core installation)"
+     ],
+     "product_count": 4,
+     "fixed_builds": [
+      "10.0.17763.9623"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134640",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5134642",
+     "products": [
+      "Windows 10 Version 21H2 for 32-bit Systems",
+      "Windows 10 Version 21H2 for ARM64-based Systems",
+      "Windows 10 Version 21H2 for x64-based Systems",
+      "Windows 10 Version 22H2 for 32-bit Systems",
+      "Windows 10 Version 22H2 for ARM64-based Systems",
+      "Windows 10 Version 22H2 for x64-based Systems"
+     ],
+     "product_count": 6,
+     "fixed_builds": [
+      "10.0.19044.7940",
+      "10.0.19045.7940"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134642",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5135564",
+     "products": [
+      "Windows 11 Version 26H1 for ARM64-based Systems",
+      "Windows 11 version 26H1 for x64-based Systems"
+     ],
+     "product_count": 2,
+     "fixed_builds": [
+      "10.0.28000.3779"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5135564",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5135566",
+     "products": [
+      "Windows 11 Version 24H2 for ARM64-based Systems",
+      "Windows 11 Version 24H2 for x64-based Systems",
+      "Windows 11 Version 25H2 for ARM64-based Systems",
+      "Windows 11 Version 25H2 for x64-based Systems",
+      "Windows 11 Version 26H2 for ARM64-based Systems",
+      "Windows 11 Version 26H2 for x64-based Systems"
+     ],
+     "product_count": 6,
+     "fixed_builds": [
+      "10.0.26100.10248",
+      "10.0.26200.10248",
+      "10.0.26300.10248"
+     ],
+     "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5135566",
+     "restart": "Yes"
+    },
+    {
+     "kb": "KB5135659",
+     "products": [
+      "Windows 11 Version 24H2 for ARM64-based Systems",
+      "Windows 11 Version 24H2 for x64-based Systems",
+      "Windows 11 Version 25H2 for ARM64-based Systems",
+      "Windows 11 Version 25H2 for x64-based Systems",
+      "Windows 11 Version 26H2 for ARM64-based Systems",
+      "Windows 11 Version 26H2 for x64-based Systems"
+     ],
+     "product_count": 6,
+     "fixed_builds": [
+      "10.0.26100.10185",
+      "10.0.26200.10185",
+      "10.0.26300.10185"
+     ],
+     "url": "",
+     "restart": "No"
+    }
+   ],
    "source": "live",
    "note": ""
   },
