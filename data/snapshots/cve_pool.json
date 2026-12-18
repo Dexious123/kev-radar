@@ -1,5 +1,44 @@
 [
  {
+  "cve": "CVE-2026-151754",
+  "vendor": "Barracuda Networks",
+  "product": "Email Security Gateway (ESG)",
+  "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+  "family": "network",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-17",
+  "cvss": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "epss": 0.01145
+ },
+ {
+  "cve": "CVE-2026-154269",
+  "vendor": "Drupal",
+  "product": "Core",
+  "name": "Drupal Core Missing Authorization Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-17",
+  "cvss": 5.3,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+  "epss": null
+ },
+ {
+  "cve": "CVE-2026-133146",
+  "vendor": "Ping Identity",
+  "product": "PingAM",
+  "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-17",
+  "cvss": 9.5,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
+  "epss": null
+ },
+ {
   "cve": "CVE-2022-32793",
   "vendor": "Apple",
   "product": "Multiple Products",
@@ -10,7 +49,7 @@
   "date_added": "2026-12-16",
   "cvss": 7.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-  "epss": 0.0119
+  "epss": 0.01897
  },
  {
   "cve": "CVE-2022-26771",
@@ -23,7 +62,7 @@
   "date_added": "2026-12-16",
   "cvss": 8.4,
   "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.01104
+  "epss": 0.02339
  },
  {
   "cve": "CVE-2024-3157",
@@ -36,7 +75,7 @@
   "date_added": "2026-12-16",
   "cvss": 8.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
-  "epss": 0.00857
+  "epss": 0.01638
  },
  {
   "cve": "CVE-2026-120017",
@@ -49,7 +88,7 @@
   "date_added": "2026-12-16",
   "cvss": 10.0,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-  "epss": 0.0044
+  "epss": 0.00968
  },
  {
   "cve": "CVE-2025-29927",
@@ -62,7 +101,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-  "epss": 0.99225
+  "epss": 0.99208
  },
  {
   "cve": "CVE-2026-86934",
@@ -75,7 +114,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-  "epss": 0.00315
+  "epss": 0.0081
  },
  {
   "cve": "CVE-2026-58072",
@@ -88,7 +127,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.0,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-  "epss": 0.00474
+  "epss": 0.01285
  },
  {
   "cve": "CVE-2026-58073",
@@ -101,7 +140,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.5,
   "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-  "epss": 0.00317
+  "epss": 0.01531
  },
  {
   "cve": "CVE-2026-41225",
@@ -114,7 +153,7 @@
   "date_added": "2026-12-16",
   "cvss": 7.2,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.00367
+  "epss": 0.00788
  },
  {
   "cve": "CVE-2025-54249",
@@ -127,7 +166,7 @@
   "date_added": "2026-12-16",
   "cvss": 6.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
-  "epss": 0.02248
+  "epss": 0.24631
  },
  {
   "cve": "CVE-2025-4576",
@@ -140,7 +179,7 @@
   "date_added": "2026-12-16",
   "cvss": 6.9,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N",
-  "epss": 0.00648
+  "epss": 0.03507
  },
  {
   "cve": "CVE-2025-4123",
@@ -153,7 +192,7 @@
   "date_added": "2026-12-16",
   "cvss": 7.6,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
-  "epss": 0.97396
+  "epss": 0.98807
  },
  {
   "cve": "CVE-2025-4388",
@@ -166,7 +205,7 @@
   "date_added": "2026-12-16",
   "cvss": 6.9,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
-  "epss": 0.03895
+  "epss": 0.16557
  },
  {
   "cve": "CVE-2025-46337",
@@ -179,7 +218,7 @@
   "date_added": "2026-12-16",
   "cvss": 10.0,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
-  "epss": 0.00771
+  "epss": 0.01365
  },
  {
   "cve": "CVE-2024-38474",
@@ -192,7 +231,7 @@
   "date_added": "2026-12-16",
   "cvss": 8.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
-  "epss": 0.02456
+  "epss": 0.04115
  },
  {
   "cve": "CVE-2024-25608",
@@ -205,7 +244,7 @@
   "date_added": "2026-12-16",
   "cvss": 6.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
-  "epss": 0.00968
+  "epss": 0.01961
  },
  {
   "cve": "CVE-2024-37152",
@@ -218,7 +257,7 @@
   "date_added": "2026-12-16",
   "cvss": 5.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-  "epss": 0.02348
+  "epss": 0.18624
  },
  {
   "cve": "CVE-2023-45648",
@@ -231,7 +270,7 @@
   "date_added": "2026-12-16",
   "cvss": 5.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-  "epss": 0.05883
+  "epss": 0.25193
  },
  {
   "cve": "CVE-2022-0342",
@@ -244,7 +283,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.94874
+  "epss": 0.99931
  },
  {
   "cve": "CVE-2026-142383",
@@ -257,7 +296,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
-  "epss": 0.02469
+  "epss": 0.04795
  },
  {
   "cve": "CVE-2026-131524",
@@ -270,7 +309,7 @@
   "date_added": "2026-12-16",
   "cvss": 10.0,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-  "epss": null
+  "epss": 0.09441
  },
  {
   "cve": "CVE-2026-145705",
@@ -283,7 +322,7 @@
   "date_added": "2026-12-16",
   "cvss": 7.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
-  "epss": 0.76908
+  "epss": 0.74583
  },
  {
   "cve": "CVE-2026-142119",
@@ -296,7 +335,7 @@
   "date_added": "2026-12-15",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.26456
+  "epss": 0.28413
  },
  {
   "cve": "CVE-2026-123903",
@@ -309,7 +348,7 @@
   "date_added": "2026-12-15",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.8524
+  "epss": 0.85561
  },
  {
   "cve": "CVE-2026-140097",
@@ -322,7 +361,7 @@
   "date_added": "2026-12-11",
   "cvss": 9.1,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-  "epss": 0.56382
+  "epss": 0.59478
  },
  {
   "cve": "CVE-2026-136858",
@@ -374,7 +413,7 @@
   "date_added": "2026-12-10",
   "cvss": 8.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-  "epss": 0.95761
+  "epss": 0.98573
  },
  {
   "cve": "CVE-2026-23871",
@@ -413,7 +452,7 @@
   "date_added": "2026-12-09",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-  "epss": 0.99986
+  "epss": 0.99797
  },
  {
   "cve": "CVE-2026-145717",
@@ -452,7 +491,7 @@
   "date_added": "2026-12-09",
   "cvss": 6.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-  "epss": 0.09974
+  "epss": 0.10178
  },
  {
   "cve": "CVE-2026-145693",
@@ -517,7 +556,7 @@
   "date_added": "2026-12-03",
   "cvss": 7.5,
   "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-  "epss": 0.04833
+  "epss": 0.04853
  },
  {
   "cve": "CVE-2026-125160",
@@ -751,7 +790,7 @@
   "date_added": "2026-11-24",
   "cvss": 8.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.16849
+  "epss": 0.77298
  },
  {
   "cve": "CVE-2026-133968",
@@ -1921,7 +1960,7 @@
   "date_added": "2026-10-14",
   "cvss": 10.0,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A",
-  "epss": 0.87443
+  "epss": 0.88124
  },
  {
   "cve": "CVE-2026-76519",
@@ -2532,7 +2571,7 @@
   "date_added": "2022-05-04",
   "cvss": 7.8,
   "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "epss": 0.86648
+  "epss": 0.86763
  },
  {
   "cve": "CVE-2026-86218",
@@ -2792,7 +2831,7 @@
   "date_added": "2026-09-22",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.34909
+  "epss": 0.66638
  },
  {
   "cve": "CVE-2023-22894",

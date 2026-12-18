@@ -1,46 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "days": [
-  {
-   "date": "2026-11-18",
-   "fixed": [
-    {
-     "cve": "CVE-2026-5430",
-     "host": "hl-portal-lnx-052.lab.invalid",
-     "owner": "Jonah Reid"
-    },
-    {
-     "cve": "CVE-2026-84869",
-     "host": "hl-pay-lnx-015.lab.invalid",
-     "owner": "Luis Ortega"
-    },
-    {
-     "cve": "CVE-2026-116606",
-     "host": "hl-edge-fw-028.lab.invalid",
-     "owner": "Jonah Reid"
-    },
-    {
-     "cve": "CVE-2026-123218",
-     "host": "hl-pay-srv-087.lab.invalid",
-     "owner": "Luis Ortega"
-    }
-   ],
-   "new_kev": [
-    {
-     "cve": "CVE-2026-115731",
-     "name": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-     "vendor": "Perforce",
-     "product": "Puppet Enterprise",
-     "hosts": [
-      "hl-edge-rtr-001.lab.invalid",
-      "hl-corp-ws-051.lab.invalid"
-     ]
-    }
-   ],
-   "discovered": [],
-   "reopened": []
-  },
   {
    "date": "2026-11-19",
    "fixed": [
@@ -1882,6 +1843,96 @@
     {
      "cve": "CVE-2026-84427",
      "host": "hl-claims-ws-038.lab.invalid"
+    }
+   ],
+   "reopened": []
+  },
+  {
+   "date": "2026-12-18",
+   "fixed": [
+    {
+     "cve": "CVE-2025-1316",
+     "host": "hl-edge-fw-017.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2022-32793",
+     "host": "hl-portal-ws-033.lab.invalid",
+     "owner": "Jonah Reid"
+    },
+    {
+     "cve": "CVE-2023-38831",
+     "host": "hl-portal-ws-063.lab.invalid",
+     "owner": "Amira Haddad"
+    },
+    {
+     "cve": "CVE-2026-142383",
+     "host": "hl-edge-fw-006.lab.invalid",
+     "owner": "Owen Park"
+    },
+    {
+     "cve": "CVE-2026-120017",
+     "host": "hl-portal-cld-002.lab.invalid",
+     "owner": "Amira Haddad"
+    },
+    {
+     "cve": "CVE-2026-145705",
+     "host": "hl-corp-ws-058.lab.invalid",
+     "owner": "Hannah Brooks"
+    },
+    {
+     "cve": "CVE-2022-0342",
+     "host": "hl-edge-rtr-011.lab.invalid",
+     "owner": "Jonah Reid"
+    }
+   ],
+   "new_kev": [
+    {
+     "cve": "CVE-2026-133146",
+     "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+     "vendor": "Ping Identity",
+     "product": "PingAM",
+     "hosts": [
+      "hl-edge-fw-008.lab.invalid",
+      "hl-claims-ws-040.lab.invalid",
+      "hl-pay-lnx-005.lab.invalid",
+      "hl-claims-srv-033.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-151754",
+     "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+     "vendor": "Barracuda Networks",
+     "product": "Email Security Gateway (ESG)",
+     "hosts": [
+      "hl-edge-fw-016.lab.invalid",
+      "hl-edge-rtr-011.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-154269",
+     "name": "Drupal Core Missing Authorization Vulnerability",
+     "vendor": "Drupal",
+     "product": "Core",
+     "hosts": [
+      "hl-id-cld-011.lab.invalid",
+      "hl-claims-srv-003.lab.invalid",
+      "hl-pay-ws-028.lab.invalid"
+     ]
+    }
+   ],
+   "discovered": [
+    {
+     "cve": "CVE-2026-75091",
+     "host": "hl-portal-cld-007.lab.invalid"
+    },
+    {
+     "cve": "CVE-2026-84334",
+     "host": "hl-id-srv-012.lab.invalid"
+    },
+    {
+     "cve": "CVE-2026-84334",
+     "host": "hl-pay-srv-097.lab.invalid"
     }
    ],
    "reopened": []
