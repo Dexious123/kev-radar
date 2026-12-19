@@ -1,5 +1,135 @@
 [
  {
+  "cve": "CVE-2026-152070",
+  "vendor": "Acronis",
+  "product": "Acronis Backup",
+  "name": "Acronis Backup Improper Authorization Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-18",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "epss": 0.0014
+ },
+ {
+  "cve": "CVE-2026-152079",
+  "vendor": "Acronis",
+  "product": "Acronis Backup",
+  "name": "Acronis Backup OS Command Injection Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-18",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "epss": 0.00818
+ },
+ {
+  "cve": "CVE-2026-146888",
+  "vendor": "Mitel",
+  "product": "MiCollab",
+  "name": "Mitel MiCollab OS Command Injection Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-18",
+  "cvss": 9.0,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+  "epss": null
+ },
+ {
+  "cve": "CVE-2026-146879",
+  "vendor": "Mitel",
+  "product": "MiCollab",
+  "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-18",
+  "cvss": 6.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+  "epss": null
+ },
+ {
+  "cve": "CVE-2026-146868",
+  "vendor": "Mitel",
+  "product": "MiCollab and MiVoice",
+  "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-18",
+  "cvss": 9.9,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+  "epss": null
+ },
+ {
+  "cve": "CVE-2026-146859",
+  "vendor": "Mitel",
+  "product": "MiCollab",
+  "name": "Mitel MiCollab OS Command Injection Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-18",
+  "cvss": 7.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+  "epss": null
+ },
+ {
+  "cve": "CVE-2026-146857",
+  "vendor": "Mitel",
+  "product": "MiCollab",
+  "name": "Mitel MiCollab SQL Injection Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-18",
+  "cvss": 7.2,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+  "epss": null
+ },
+ {
+  "cve": "CVE-2026-155117",
+  "vendor": "Mitel",
+  "product": "MiCollab",
+  "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-18",
+  "cvss": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "epss": null
+ },
+ {
+  "cve": "CVE-2026-155111",
+  "vendor": "Mitel",
+  "product": "MiCollab",
+  "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-18",
+  "cvss": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": null
+ },
+ {
+  "cve": "CVE-2026-155112",
+  "vendor": "Mitel",
+  "product": "MiCollab",
+  "name": "Mitel MiCollab OS Command Injection Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-18",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "epss": null
+ },
+ {
   "cve": "CVE-2026-151754",
   "vendor": "Barracuda Networks",
   "product": "Email Security Gateway (ESG)",
@@ -10,7 +140,7 @@
   "date_added": "2026-12-17",
   "cvss": 9.2,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-  "epss": 0.01145
+  "epss": 0.02296
  },
  {
   "cve": "CVE-2026-154269",
@@ -23,7 +153,7 @@
   "date_added": "2026-12-17",
   "cvss": 5.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-  "epss": null
+  "epss": 0.00604
  },
  {
   "cve": "CVE-2026-133146",
@@ -36,7 +166,7 @@
   "date_added": "2026-12-17",
   "cvss": 9.5,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
-  "epss": null
+  "epss": 0.0085
  },
  {
   "cve": "CVE-2022-32793",
@@ -49,7 +179,7 @@
   "date_added": "2026-12-16",
   "cvss": 7.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-  "epss": 0.01897
+  "epss": 0.02247
  },
  {
   "cve": "CVE-2022-26771",
@@ -62,7 +192,7 @@
   "date_added": "2026-12-16",
   "cvss": 8.4,
   "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.02339
+  "epss": 0.028
  },
  {
   "cve": "CVE-2024-3157",
@@ -75,7 +205,7 @@
   "date_added": "2026-12-16",
   "cvss": 8.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
-  "epss": 0.01638
+  "epss": 0.01849
  },
  {
   "cve": "CVE-2026-120017",
@@ -88,7 +218,7 @@
   "date_added": "2026-12-16",
   "cvss": 10.0,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-  "epss": 0.00968
+  "epss": 0.0108
  },
  {
   "cve": "CVE-2025-29927",
@@ -101,7 +231,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-  "epss": 0.99208
+  "epss": 0.99484
  },
  {
   "cve": "CVE-2026-86934",
@@ -114,7 +244,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-  "epss": 0.0081
+  "epss": 0.10476
  },
  {
   "cve": "CVE-2026-58072",
@@ -127,7 +257,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.0,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-  "epss": 0.01285
+  "epss": 0.01444
  },
  {
   "cve": "CVE-2026-58073",
@@ -140,7 +270,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.5,
   "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-  "epss": 0.01531
+  "epss": 0.0163
  },
  {
   "cve": "CVE-2026-41225",
@@ -153,7 +283,7 @@
   "date_added": "2026-12-16",
   "cvss": 7.2,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.00788
+  "epss": 0.0086
  },
  {
   "cve": "CVE-2025-54249",
@@ -166,7 +296,7 @@
   "date_added": "2026-12-16",
   "cvss": 6.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
-  "epss": 0.24631
+  "epss": 0.25785
  },
  {
   "cve": "CVE-2025-4576",
@@ -192,7 +322,7 @@
   "date_added": "2026-12-16",
   "cvss": 7.6,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
-  "epss": 0.98807
+  "epss": 0.98702
  },
  {
   "cve": "CVE-2025-4388",
@@ -205,7 +335,7 @@
   "date_added": "2026-12-16",
   "cvss": 6.9,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
-  "epss": 0.16557
+  "epss": 0.17143
  },
  {
   "cve": "CVE-2025-46337",
@@ -218,7 +348,7 @@
   "date_added": "2026-12-16",
   "cvss": 10.0,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
-  "epss": 0.01365
+  "epss": 0.01602
  },
  {
   "cve": "CVE-2024-38474",
@@ -231,7 +361,7 @@
   "date_added": "2026-12-16",
   "cvss": 8.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
-  "epss": 0.04115
+  "epss": 0.04449
  },
  {
   "cve": "CVE-2024-25608",
@@ -244,7 +374,7 @@
   "date_added": "2026-12-16",
   "cvss": 6.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
-  "epss": 0.01961
+  "epss": 0.02058
  },
  {
   "cve": "CVE-2024-37152",
@@ -257,7 +387,7 @@
   "date_added": "2026-12-16",
   "cvss": 5.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-  "epss": 0.18624
+  "epss": 0.1999
  },
  {
   "cve": "CVE-2023-45648",
@@ -270,7 +400,7 @@
   "date_added": "2026-12-16",
   "cvss": 5.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-  "epss": 0.25193
+  "epss": 0.27812
  },
  {
   "cve": "CVE-2022-0342",
@@ -283,7 +413,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.99931
+  "epss": 0.99832
  },
  {
   "cve": "CVE-2026-142383",
@@ -296,7 +426,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
-  "epss": 0.04795
+  "epss": 0.58129
  },
  {
   "cve": "CVE-2026-131524",
@@ -309,7 +439,7 @@
   "date_added": "2026-12-16",
   "cvss": 10.0,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-  "epss": 0.09441
+  "epss": 0.09849
  },
  {
   "cve": "CVE-2026-145705",
@@ -322,7 +452,7 @@
   "date_added": "2026-12-16",
   "cvss": 7.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
-  "epss": 0.74583
+  "epss": 0.79043
  },
  {
   "cve": "CVE-2026-142119",
@@ -413,7 +543,7 @@
   "date_added": "2026-12-10",
   "cvss": 8.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-  "epss": 0.98573
+  "epss": 0.9918
  },
  {
   "cve": "CVE-2026-23871",
@@ -452,7 +582,7 @@
   "date_added": "2026-12-09",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-  "epss": 0.99797
+  "epss": 0.99808
  },
  {
   "cve": "CVE-2026-145717",
@@ -518,32 +648,6 @@
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
   "epss": 0.11676
- },
- {
-  "cve": "CVE-2026-80325",
-  "vendor": "Ping Identity",
-  "product": "PingIDM",
-  "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-12-04",
-  "cvss": 9.3,
-  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
-  "epss": 0.37149
- },
- {
-  "cve": "CVE-2026-80326",
-  "vendor": "Ping Identity",
-  "product": "PingIDM",
-  "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-12-04",
-  "cvss": 9.3,
-  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
-  "epss": 0.0253
  },
  {
   "cve": "CVE-2026-87887",
@@ -855,7 +959,7 @@
   "date_added": "2026-11-20",
   "cvss": 6.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-  "epss": 0.01102
+  "epss": 0.01185
  },
  {
   "cve": "CVE-2026-76466",
@@ -1118,19 +1222,6 @@
   "epss": 0.01032
  },
  {
-  "cve": "CVE-2026-119977",
-  "vendor": "WordPress",
-  "product": "WordPress Core",
-  "name": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-11-03",
-  "cvss": 8.1,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.57072
- },
- {
   "cve": "CVE-2025-49704",
   "vendor": "Microsoft",
   "product": "SharePoint",
@@ -1365,30 +1456,30 @@
   "epss": 0.9941
  },
  {
-  "cve": "CVE-2025-53690",
-  "vendor": "Sitecore",
-  "product": "Multiple Products",
-  "name": "Sitecore Multiple Products Deserialization of Untrusted Data Vulnerability",
-  "family": "any",
+  "cve": "CVE-2010-4398",
+  "vendor": "Microsoft",
+  "product": "Windows",
+  "name": "Microsoft Windows Kernel Stack-Based Buffer Overflow Vulnerability",
+  "family": "windows",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2025-09-04",
-  "cvss": 9.0,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-  "epss": 0.62546
+  "date_added": "2022-03-28",
+  "cvss": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.08661
  },
  {
-  "cve": "CVE-2020-3569",
-  "vendor": "Cisco",
-  "product": "IOS XR",
-  "name": "Cisco IOS XR Software DVMRP Memory Exhaustion Vulnerability",
-  "family": "network",
+  "cve": "CVE-2013-6282",
+  "vendor": "Linux",
+  "product": "Kernel",
+  "name": "Linux Kernel Improper Input Validation Vulnerability",
+  "family": "linux",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2021-11-03",
-  "cvss": 8.6,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
-  "epss": 0.03384
+  "date_added": "2022-09-15",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.39711
  },
  {
   "cve": "CVE-2025-24990",
@@ -1404,121 +1495,121 @@
   "epss": 0.10935
  },
  {
-  "cve": "CVE-2025-48595",
-  "vendor": "Android",
-  "product": "Framework",
-  "name": "Android Framework Integer Overflow Vulnerability",
-  "family": "workstation",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-06-02",
-  "cvss": 8.4,
-  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.02159
- },
- {
-  "cve": "CVE-2024-34102",
-  "vendor": "Adobe",
-  "product": "Commerce and Magento Open Source",
-  "name": "Adobe Commerce and Magento Open Source Improper Restriction of XML External Entity Reference (XXE) Vulnerability",
-  "family": "workstation",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2024-07-17",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.99995
- },
- {
-  "cve": "CVE-2026-35616",
-  "vendor": "Fortinet",
-  "product": "FortiClient EMS",
-  "name": "Fortinet FortiClient EMS Improper Access Control Vulnerability",
-  "family": "network",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-04-06",
-  "cvss": 9.1,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-  "epss": 0.94085
- },
- {
-  "cve": "CVE-2023-38606",
-  "vendor": "Apple",
-  "product": "Multiple Products",
-  "name": "Apple Multiple Products Kernel Unspecified Vulnerability",
-  "family": "linux",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2023-07-26",
-  "cvss": 5.5,
-  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
-  "epss": 0.02899
- },
- {
-  "cve": "CVE-2026-34621",
-  "vendor": "Adobe",
-  "product": "Acrobat and Reader",
-  "name": "Adobe Acrobat and Reader Prototype Pollution Vulnerability",
-  "family": "workstation",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-04-13",
-  "cvss": 8.6,
-  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-  "epss": 0.07621
- },
- {
-  "cve": "CVE-2022-32894",
-  "vendor": "Apple",
-  "product": "iOS and macOS",
-  "name": "Apple iOS and macOS Out-of-Bounds Write Vulnerability",
-  "family": "workstation",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2022-08-18",
-  "cvss": 7.8,
-  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "epss": 0.03286
- },
- {
-  "cve": "CVE-2015-0071",
+  "cve": "CVE-2015-1769",
   "vendor": "Microsoft",
-  "product": "Internet Explorer",
-  "name": "Microsoft Internet Explorer ASLR Bypass Vulnerability",
+  "product": "Windows",
+  "name": "Microsoft Windows Mount Manager Privilege Escalation Vulnerability",
   "family": "windows",
   "in_kev": true,
   "ransomware": false,
   "date_added": "2022-05-25",
-  "cvss": 6.5,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
-  "epss": 0.3997
+  "cvss": 6.6,
+  "cvss_vector": "CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.04078
  },
  {
-  "cve": "CVE-2015-0313",
-  "vendor": "Adobe",
-  "product": "Flash Player",
-  "name": "Adobe Flash Player Use-After-Free Vulnerability",
-  "family": "workstation",
+  "cve": "CVE-2026-9082",
+  "vendor": "Drupal",
+  "product": "Core",
+  "name": "Drupal Core SQL Injection Vulnerability",
+  "family": "any",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2022-04-13",
-  "cvss": 7.8,
-  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "epss": 0.95341
+  "date_added": "2026-05-22",
+  "cvss": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.90766
  },
  {
-  "cve": "CVE-2015-8651",
-  "vendor": "Adobe",
-  "product": "Flash Player",
-  "name": "Adobe Flash Player Integer Overflow Vulnerability",
-  "family": "workstation",
+  "cve": "CVE-2022-1364",
+  "vendor": "Google",
+  "product": "Chromium V8",
+  "name": "Google Chromium V8 Type Confusion Vulnerability",
+  "family": "any",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2022-05-25",
+  "date_added": "2022-04-15",
   "cvss": 8.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "epss": 0.67922
+  "epss": 0.13921
+ },
+ {
+  "cve": "CVE-2024-12987",
+  "vendor": "DrayTek",
+  "product": "Vigor Routers",
+  "name": "DrayTek Vigor Routers OS Command Injection Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2025-05-15",
+  "cvss": 6.9,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+  "epss": 0.98223
+ },
+ {
+  "cve": "CVE-2013-3893",
+  "vendor": "Microsoft",
+  "product": "Internet Explorer",
+  "name": "Microsoft Internet Explorer Resource Management Errors Vulnerability",
+  "family": "windows",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2025-08-12",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "epss": 0.87639
+ },
+ {
+  "cve": "CVE-2026-48939",
+  "vendor": "iCagenda",
+  "product": "iCagenda",
+  "name": "iCagenda Unrestricted Upload of File with Dangerous Type Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-07-10",
+  "cvss": 10.0,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/AU:Y/U:Red",
+  "epss": 0.91199
+ },
+ {
+  "cve": "CVE-2021-39226",
+  "vendor": "Grafana Labs",
+  "product": "Grafana",
+  "name": "Grafana Authentication Bypass Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-08-25",
+  "cvss": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.99933
+ },
+ {
+  "cve": "CVE-2018-14634",
+  "vendor": "Linux",
+  "product": "Kernel",
+  "name": "Linux Kernel Integer Overflow Vulnerability",
+  "family": "linux",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-01-26",
+  "cvss": 7.8,
+  "cvss_vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.15045
+ },
+ {
+  "cve": "CVE-2015-2051",
+  "vendor": "D-Link",
+  "product": "DIR-645 Router",
+  "name": "D-Link DIR-645 Router Remote Code Execution Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-02-10",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.97101
  },
  {
   "cve": "CVE-2026-84430",
@@ -2795,6 +2886,19 @@
   "epss": 0.78749
  },
  {
+  "cve": "CVE-2026-35616",
+  "vendor": "Fortinet",
+  "product": "FortiClient EMS",
+  "name": "Fortinet FortiClient EMS Improper Access Control Vulnerability",
+  "family": "network",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-04-06",
+  "cvss": 9.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+  "epss": 0.94085
+ },
+ {
   "cve": "CVE-2015-5477",
   "vendor": "ISC",
   "product": "BIND",
@@ -3209,5 +3313,44 @@
   "cvss": 4.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
   "epss": 0.07772
+ },
+ {
+  "cve": "CVE-2026-119977",
+  "vendor": "WordPress",
+  "product": "WordPress Core",
+  "name": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-11-03",
+  "cvss": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.57072
+ },
+ {
+  "cve": "CVE-2026-80325",
+  "vendor": "Ping Identity",
+  "product": "PingIDM",
+  "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-04",
+  "cvss": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+  "epss": 0.32871
+ },
+ {
+  "cve": "CVE-2026-80326",
+  "vendor": "Ping Identity",
+  "product": "PingIDM",
+  "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-04",
+  "cvss": 9.3,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+  "epss": 0.02003
  }
 ]

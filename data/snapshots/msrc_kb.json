@@ -1,9 +1,23 @@
 {
- "fetched_at": "2026-12-18T13:56:58Z",
+ "fetched_at": "2026-12-19T13:16:49Z",
  "source": "https://api.msrc.microsoft.com/cvrf/v3.0/",
- "cve_count": 32,
+ "cve_count": 34,
  "patch_count": 226,
  "cves": {
+  "CVE-2010-4398": {
+   "document_id": null,
+   "document_title": "",
+   "patches": [],
+   "source": "live",
+   "note": "MSRC has no security update for this CVE."
+  },
+  "CVE-2013-3893": {
+   "document_id": null,
+   "document_title": "",
+   "patches": [],
+   "source": "live",
+   "note": "MSRC has no security update for this CVE."
+  },
   "CVE-2014-4113": {
    "document_id": null,
    "document_title": "",
@@ -18,7 +32,7 @@
    "source": "live",
    "note": "MSRC has no security update for this CVE."
   },
-  "CVE-2015-0071": {
+  "CVE-2015-1769": {
    "document_id": null,
    "document_title": "",
    "patches": [],
