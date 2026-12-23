@@ -1,59 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "days": [
-  {
-   "date": "2026-11-23",
-   "fixed": [
-    {
-     "cve": "CVE-2024-3400",
-     "host": "hl-edge-fw-012.lab.invalid",
-     "owner": "Owen Park"
-    },
-    {
-     "cve": "CVE-2026-75627",
-     "host": "hl-edge-fw-004.lab.invalid",
-     "owner": "Jonah Reid"
-    },
-    {
-     "cve": "CVE-2026-116779",
-     "host": "hl-portal-lnx-042.lab.invalid",
-     "owner": "Amira Haddad"
-    },
-    {
-     "cve": "CVE-2026-123039",
-     "host": "hl-claims-srv-025.lab.invalid",
-     "owner": "Noah Berger"
-    },
-    {
-     "cve": "CVE-2026-87491",
-     "host": "hl-pay-srv-063.lab.invalid",
-     "owner": "Luis Ortega"
-    },
-    {
-     "cve": "CVE-2026-123158",
-     "host": "hl-id-lnx-012.lab.invalid",
-     "owner": "Elena Voss"
-    },
-    {
-     "cve": "CVE-2026-124194",
-     "host": "hl-portal-ws-001.lab.invalid",
-     "owner": "Amira Haddad"
-    }
-   ],
-   "new_kev": [],
-   "discovered": [
-    {
-     "cve": "CVE-2026-84427",
-     "host": "hl-pay-srv-054.lab.invalid"
-    },
-    {
-     "cve": "CVE-2026-84349",
-     "host": "hl-portal-ws-012.lab.invalid"
-    }
-   ],
-   "reopened": []
-  },
   {
    "date": "2026-11-24",
    "fixed": [
@@ -1951,6 +1899,80 @@
    ],
    "new_kev": [],
    "discovered": [],
+   "reopened": []
+  },
+  {
+   "date": "2026-12-23",
+   "fixed": [
+    {
+     "cve": "CVE-2024-38474",
+     "host": "hl-portal-lnx-020.lab.invalid",
+     "owner": "Amira Haddad"
+    },
+    {
+     "cve": "CVE-2026-142748",
+     "host": "hl-pay-ws-048.lab.invalid",
+     "owner": "Priya Shah"
+    },
+    {
+     "cve": "CVE-2026-46300",
+     "host": "hl-id-lnx-040.lab.invalid",
+     "owner": "Marcus Chen"
+    },
+    {
+     "cve": "CVE-2026-152070",
+     "host": "hl-id-lnx-048.lab.invalid",
+     "owner": "Marcus Chen"
+    },
+    {
+     "cve": "CVE-2026-131530",
+     "host": "hl-edge-fw-019.lab.invalid",
+     "owner": "Owen Park"
+    },
+    {
+     "cve": "CVE-2026-151754",
+     "host": "hl-edge-fw-016.lab.invalid",
+     "owner": "Jonah Reid"
+    }
+   ],
+   "new_kev": [
+    {
+     "cve": "CVE-2026-138442",
+     "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+     "vendor": "ServiceNow",
+     "product": "ServiceNow AI Platform",
+     "hosts": [
+      "hl-portal-cld-012.lab.invalid",
+      "hl-claims-ws-030.lab.invalid",
+      "hl-pay-srv-063.lab.invalid",
+      "hl-pay-srv-098.lab.invalid"
+     ]
+    },
+    {
+     "cve": "CVE-2026-145459",
+     "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+     "vendor": "Apple",
+     "product": "iOS and iPadOS",
+     "hosts": [
+      "hl-pay-ws-064.lab.invalid",
+      "hl-pay-ws-048.lab.invalid"
+     ]
+    }
+   ],
+   "discovered": [
+    {
+     "cve": "CVE-2026-84351",
+     "host": "hl-portal-cld-007.lab.invalid"
+    },
+    {
+     "cve": "CVE-2026-84425",
+     "host": "hl-edge-fw-036.lab.invalid"
+    },
+    {
+     "cve": "CVE-2026-84430",
+     "host": "hl-portal-lnx-052.lab.invalid"
+    }
+   ],
    "reopened": []
   }
  ]
