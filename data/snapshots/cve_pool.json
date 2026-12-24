@@ -1,5 +1,57 @@
 [
  {
+  "cve": "CVE-2026-156442",
+  "vendor": "Quantum",
+  "product": "CatDV",
+  "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-23",
+  "cvss": 7.7,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+  "epss": 0.00868
+ },
+ {
+  "cve": "CVE-2026-156441",
+  "vendor": "Quantum",
+  "product": "CatDV",
+  "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-23",
+  "cvss": 9.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "epss": 0.01404
+ },
+ {
+  "cve": "CVE-2026-125615",
+  "vendor": "Six Apart",
+  "product": "Movable Type",
+  "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-23",
+  "cvss": 9.8,
+  "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.74634
+ },
+ {
+  "cve": "CVE-2026-144980",
+  "vendor": "Six Apart",
+  "product": "Movable Type",
+  "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-12-23",
+  "cvss": 7.5,
+  "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+  "epss": 0.01172
+ },
+ {
   "cve": "CVE-2026-138442",
   "vendor": "ServiceNow",
   "product": "ServiceNow AI Platform",
@@ -10,7 +62,7 @@
   "date_added": "2026-12-22",
   "cvss": 9.3,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-  "epss": 0.01582
+  "epss": 0.02836
  },
  {
   "cve": "CVE-2026-145459",
@@ -23,7 +75,7 @@
   "date_added": "2026-12-22",
   "cvss": 7.0,
   "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "epss": 0.00355
+  "epss": 0.00574
  },
  {
   "cve": "CVE-2026-152070",
@@ -179,7 +231,7 @@
   "date_added": "2026-12-17",
   "cvss": 5.3,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-  "epss": 0.01687
+  "epss": 0.11303
  },
  {
   "cve": "CVE-2026-133146",
@@ -452,7 +504,7 @@
   "date_added": "2026-12-16",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
-  "epss": 0.75921
+  "epss": 0.71915
  },
  {
   "cve": "CVE-2026-131524",
@@ -504,7 +556,7 @@
   "date_added": "2026-12-15",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.86046
+  "epss": 0.83586
  },
  {
   "cve": "CVE-2026-140097",
@@ -1011,7 +1063,7 @@
   "date_added": "2026-11-18",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.0309
+  "epss": 0.03069
  },
  {
   "cve": "CVE-2026-40217",
@@ -2246,7 +2298,7 @@
   "date_added": "2026-01-26",
   "cvss": 9.3,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-  "epss": 0.97455
+  "epss": 0.97407
  },
  {
   "cve": "CVE-2016-3081",
