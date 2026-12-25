@@ -10,7 +10,7 @@
   "date_added": "2026-12-23",
   "cvss": 7.7,
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
-  "epss": 0.00868
+  "epss": 0.01143
  },
  {
   "cve": "CVE-2026-156441",
@@ -23,7 +23,7 @@
   "date_added": "2026-12-23",
   "cvss": 9.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-  "epss": 0.01404
+  "epss": 0.01624
  },
  {
   "cve": "CVE-2026-125615",
@@ -36,7 +36,7 @@
   "date_added": "2026-12-23",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.74634
+  "epss": 0.8246
  },
  {
   "cve": "CVE-2026-144980",
@@ -49,7 +49,7 @@
   "date_added": "2026-12-23",
   "cvss": 7.5,
   "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-  "epss": 0.01172
+  "epss": 0.01298
  },
  {
   "cve": "CVE-2026-138442",
@@ -62,7 +62,7 @@
   "date_added": "2026-12-22",
   "cvss": 9.3,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-  "epss": 0.02836
+  "epss": 0.03128
  },
  {
   "cve": "CVE-2026-145459",
@@ -75,7 +75,7 @@
   "date_added": "2026-12-22",
   "cvss": 7.0,
   "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "epss": 0.00574
+  "epss": 0.01835
  },
  {
   "cve": "CVE-2026-152070",
@@ -218,7 +218,7 @@
   "date_added": "2026-12-17",
   "cvss": 9.2,
   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-  "epss": 0.02784
+  "epss": 0.07256
  },
  {
   "cve": "CVE-2026-154269",
@@ -296,7 +296,7 @@
   "date_added": "2026-12-16",
   "cvss": 10.0,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-  "epss": 0.01303
+  "epss": 0.01286
  },
  {
   "cve": "CVE-2025-29927",
@@ -517,7 +517,7 @@
   "date_added": "2026-12-16",
   "cvss": 10.0,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-  "epss": 0.09849
+  "epss": 0.15465
  },
  {
   "cve": "CVE-2026-145705",
@@ -582,7 +582,7 @@
   "date_added": "2026-12-10",
   "cvss": 9.1,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-  "epss": 0.685
+  "epss": 0.69528
  },
  {
   "cve": "CVE-2026-147577",
@@ -1222,58 +1222,6 @@
   "epss": 0.06511
  },
  {
-  "cve": "CVE-2026-102895",
-  "vendor": "GPUStack",
-  "product": "GPUStack",
-  "name": "GPUStack Improper Authentication Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-11-09",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.2014
- },
- {
-  "cve": "CVE-2026-123158",
-  "vendor": "OpenBSD",
-  "product": "OpenSSH",
-  "name": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-  "family": "linux",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-11-09",
-  "cvss": 8.1,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.89631
- },
- {
-  "cve": "CVE-2026-116779",
-  "vendor": "SignalWire",
-  "product": "FreeSwitch",
-  "name": "SignalWire FreeSwitch Code Injection Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-11-09",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.43693
- },
- {
-  "cve": "CVE-2026-123218",
-  "vendor": "IBM",
-  "product": "Aspera Faspex",
-  "name": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-11-09",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.01014
- },
- {
   "cve": "CVE-2025-49704",
   "vendor": "Microsoft",
   "product": "SharePoint",
@@ -1508,160 +1456,160 @@
   "epss": 0.9941
  },
  {
-  "cve": "CVE-2026-1281",
-  "vendor": "Ivanti",
-  "product": "Endpoint Manager Mobile (EPMM)",
-  "name": "Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability",
-  "family": "network",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-01-29",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.98688
- },
- {
-  "cve": "CVE-2016-7836",
-  "vendor": "SKYSEA",
-  "product": "Client View",
-  "name": "SKYSEA Client View Improper Authentication Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2025-10-14",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.19919
- },
- {
-  "cve": "CVE-2019-17558",
-  "vendor": "Apache",
-  "product": "Solr",
-  "name": "Apache Solr VelocityResponseWriter Plug-In Remote Code Execution Vulnerability",
-  "family": "linux",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2021-11-03",
-  "cvss": 7.5,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.98567
- },
- {
-  "cve": "CVE-2010-3904",
-  "vendor": "Linux",
-  "product": "Kernel",
-  "name": "Linux Kernel Improper Input Validation Vulnerability",
-  "family": "linux",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2023-05-12",
-  "cvss": 7.8,
-  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.15861
- },
- {
-  "cve": "CVE-2026-8398",
-  "vendor": "Daemon",
-  "product": "Daemon Tools Lite",
-  "name": "Daemon Tools Lite Embedded Malicious Code Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-05-27",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.01482
- },
- {
-  "cve": "CVE-2018-11776",
-  "vendor": "Apache",
-  "product": "Struts",
-  "name": "Apache Struts Remote Code Execution Vulnerability",
-  "family": "linux",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2021-11-03",
-  "cvss": 8.1,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.99996
- },
- {
-  "cve": "CVE-2024-8957",
-  "vendor": "PTZOptics",
-  "product": "PT30X-SDI/NDI Cameras",
-  "name": "PTZOptics PT30X-SDI/NDI Cameras OS Command Injection Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2024-11-04",
-  "cvss": 7.2,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.7984
- },
- {
-  "cve": "CVE-2014-3120",
-  "vendor": "Elastic",
-  "product": "Elasticsearch",
-  "name": "Elasticsearch Remote Code Execution Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2022-03-25",
-  "cvss": 8.1,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-  "epss": 0.88559
- },
- {
-  "cve": "CVE-2008-4128",
-  "vendor": "Cisco",
-  "product": "IOS",
-  "name": "Cisco IOS Cross-Site Request Forgery Vulnerability",
-  "family": "network",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2026-07-13",
-  "cvss": 8.1,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
-  "epss": 0.35238
- },
- {
-  "cve": "CVE-2021-39226",
-  "vendor": "Grafana Labs",
-  "product": "Grafana",
-  "name": "Grafana Authentication Bypass Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2022-08-25",
-  "cvss": 9.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.99933
- },
- {
-  "cve": "CVE-2014-4114",
+  "cve": "CVE-2026-21525",
   "vendor": "Microsoft",
   "product": "Windows",
-  "name": "Microsoft Windows Object Linking & Embedding (OLE) Remote Code Execution Vulnerability",
+  "name": "Microsoft Windows NULL Pointer Dereference Vulnerability",
   "family": "windows",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2022-03-03",
-  "cvss": 7.8,
-  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "epss": 0.81628
+  "date_added": "2026-02-10",
+  "cvss": 6.2,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C",
+  "epss": 0.05041
  },
  {
-  "cve": "CVE-2024-11120",
-  "vendor": "GeoVision",
-  "product": "Multiple Devices",
-  "name": "GeoVision Devices OS Command Injection Vulnerability",
+  "cve": "CVE-2025-2783",
+  "vendor": "Google",
+  "product": "Chromium Mojo",
+  "name": "Google Chromium Mojo Sandbox Escape Vulnerability",
   "family": "any",
   "in_kev": true,
   "ransomware": false,
-  "date_added": "2025-05-07",
+  "date_added": "2025-03-27",
+  "cvss": 8.3,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+  "epss": 0.10674
+ },
+ {
+  "cve": "CVE-2024-28987",
+  "vendor": "SolarWinds",
+  "product": "Web Help Desk",
+  "name": "SolarWinds Web Help Desk Hardcoded Credential Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2024-10-15",
+  "cvss": 9.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+  "epss": 0.93512
+ },
+ {
+  "cve": "CVE-2017-0005",
+  "vendor": "Microsoft",
+  "product": "Windows",
+  "name": "Microsoft Windows Graphics Device Interface (GDI) Privilege Escalation Vulnerability",
+  "family": "windows",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-05-24",
+  "cvss": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.10934
+ },
+ {
+  "cve": "CVE-2025-21590",
+  "vendor": "Juniper",
+  "product": "Junos OS",
+  "name": "Juniper Junos OS Improper Isolation or Compartmentalization Vulnerability",
+  "family": "network",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2025-03-13",
+  "cvss": 4.4,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N",
+  "epss": 0.01752
+ },
+ {
+  "cve": "CVE-2022-4262",
+  "vendor": "Google",
+  "product": "Chromium V8",
+  "name": "Google Chromium V8 Type Confusion Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-12-05",
+  "cvss": 8.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+  "epss": 0.27037
+ },
+ {
+  "cve": "CVE-2026-39808",
+  "vendor": "Fortinet",
+  "product": "FortiSandbox",
+  "name": "Fortinet FortiSandbox OS Command Injection Vulnerability",
+  "family": "network",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-07-16",
+  "cvss": 9.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+  "epss": 0.93725
+ },
+ {
+  "cve": "CVE-2026-32201",
+  "vendor": "Microsoft",
+  "product": "SharePoint Server",
+  "name": "Microsoft SharePoint Server Improper Input Validation Vulnerability",
+  "family": "windows",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-04-14",
+  "cvss": 6.5,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N/E:F/RL:O/RC:C",
+  "epss": 0.81468
+ },
+ {
+  "cve": "CVE-2022-22265",
+  "vendor": "Samsung",
+  "product": "Mobile Devices",
+  "name": "Samsung Mobile Devices Use-After-Free Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2023-09-18",
+  "cvss": 5.0,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:C/C:L/I:L/A:L",
+  "epss": 0.00418
+ },
+ {
+  "cve": "CVE-2024-5217",
+  "vendor": "ServiceNow",
+  "product": "Utah, Vancouver, and Washington DC Now Platform",
+  "name": "ServiceNow Incomplete List of Disallowed Inputs Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2024-07-29",
+  "cvss": 9.2,
+  "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+  "epss": 0.99628
+ },
+ {
+  "cve": "CVE-2018-8611",
+  "vendor": "Microsoft",
+  "product": "Windows",
+  "name": "Microsoft Windows Kernel Privilege Escalation Vulnerability",
+  "family": "windows",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2022-05-24",
+  "cvss": 7.8,
+  "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.05099
+ },
+ {
+  "cve": "CVE-2020-12641",
+  "vendor": "Roundcube",
+  "product": "Roundcube Webmail",
+  "name": "Roundcube Webmail Remote Code Execution Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2023-06-22",
   "cvss": 9.8,
   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-  "epss": 0.28179
+  "epss": 0.99549
  },
  {
   "cve": "CVE-2026-84430",
@@ -2535,19 +2483,6 @@
   "epss": 0.07134
  },
  {
-  "cve": "CVE-2022-4262",
-  "vendor": "Google",
-  "product": "Chromium V8",
-  "name": "Google Chromium V8 Type Confusion Vulnerability",
-  "family": "any",
-  "in_kev": true,
-  "ransomware": false,
-  "date_added": "2022-12-05",
-  "cvss": 8.8,
-  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-  "epss": 0.27037
- },
- {
   "cve": "CVE-2026-93616",
   "vendor": "Check Point",
   "product": "Multiple Products",
@@ -3404,6 +3339,58 @@
   "cvss": 7.5,
   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N",
   "epss": 0.0804
+ },
+ {
+  "cve": "CVE-2026-102895",
+  "vendor": "GPUStack",
+  "product": "GPUStack",
+  "name": "GPUStack Improper Authentication Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-11-09",
+  "cvss": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.2014
+ },
+ {
+  "cve": "CVE-2026-116779",
+  "vendor": "SignalWire",
+  "product": "FreeSwitch",
+  "name": "SignalWire FreeSwitch Code Injection Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-11-09",
+  "cvss": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.43693
+ },
+ {
+  "cve": "CVE-2026-123158",
+  "vendor": "OpenBSD",
+  "product": "OpenSSH",
+  "name": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
+  "family": "linux",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-11-09",
+  "cvss": 8.1,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.89631
+ },
+ {
+  "cve": "CVE-2026-123218",
+  "vendor": "IBM",
+  "product": "Aspera Faspex",
+  "name": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
+  "family": "any",
+  "in_kev": true,
+  "ransomware": false,
+  "date_added": "2026-11-09",
+  "cvss": 9.8,
+  "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "epss": 0.01014
  },
  {
   "cve": "CVE-2026-80325",
