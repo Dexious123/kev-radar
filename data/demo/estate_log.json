@@ -1,143 +1,7 @@
 {
  "seed": 2604,
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "days": [
-  {
-   "date": "2026-11-26",
-   "fixed": [
-    {
-     "cve": "CVE-2026-90436",
-     "host": "hl-id-cld-001.lab.invalid",
-     "owner": "Elena Voss"
-    },
-    {
-     "cve": "CVE-2026-111560",
-     "host": "hl-edge-rtr-012.lab.invalid",
-     "owner": "Jonah Reid"
-    },
-    {
-     "cve": "CVE-2026-133968",
-     "host": "hl-edge-fw-019.lab.invalid",
-     "owner": "Owen Park"
-    },
-    {
-     "cve": "CVE-2026-90436",
-     "host": "hl-portal-lnx-028.lab.invalid",
-     "owner": "Amira Haddad"
-    }
-   ],
-   "new_kev": [
-    {
-     "cve": "CVE-2023-25914",
-     "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-     "vendor": "Danfoss",
-     "product": "AK-SM 800A Series",
-     "hosts": [
-      "hl-corp-srv-032.lab.invalid",
-      "hl-corp-srv-080.lab.invalid",
-      "hl-portal-lnx-041.lab.invalid",
-      "hl-edge-fw-021.lab.invalid"
-     ]
-    },
-    {
-     "cve": "CVE-2023-25915",
-     "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-     "vendor": "Danfoss",
-     "product": "AK-SM 800A Series",
-     "hosts": [
-      "hl-id-srv-029.lab.invalid",
-      "hl-claims-srv-008.lab.invalid"
-     ]
-    },
-    {
-     "cve": "CVE-2025-41450",
-     "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-     "vendor": "Danfoss",
-     "product": "AK-SM 800A Series",
-     "hosts": [
-      "hl-pay-srv-027.lab.invalid",
-      "hl-id-cld-003.lab.invalid"
-     ]
-    },
-    {
-     "cve": "CVE-2026-133275",
-     "name": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "hosts": [
-      "hl-edge-fw-019.lab.invalid",
-      "hl-id-srv-036.lab.invalid",
-      "hl-portal-ws-060.lab.invalid",
-      "hl-portal-lnx-038.lab.invalid"
-     ]
-    },
-    {
-     "cve": "CVE-2026-133303",
-     "name": "Mitel MiCollab XML Injection Vulnerability",
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "hosts": [
-      "hl-edge-fw-016.lab.invalid",
-      "hl-corp-srv-090.lab.invalid",
-      "hl-portal-lnx-003.lab.invalid"
-     ]
-    },
-    {
-     "cve": "CVE-2026-133311",
-     "name": "Mitel MiCollab Weak Authentication Vulnerability",
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "hosts": [
-      "hl-corp-srv-041.lab.invalid",
-      "hl-pay-lnx-043.lab.invalid",
-      "hl-pay-srv-076.lab.invalid"
-     ]
-    },
-    {
-     "cve": "CVE-2026-133323",
-     "name": "Mitel MiCollab OS Command Injection Vulnerability",
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "hosts": [
-      "hl-id-cld-011.lab.invalid",
-      "hl-claims-ws-013.lab.invalid"
-     ]
-    },
-    {
-     "cve": "CVE-2026-133324",
-     "name": "Mitel MiCollab Not Failing Securely Vulnerability",
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "hosts": [
-      "hl-id-lnx-047.lab.invalid",
-      "hl-pay-ws-010.lab.invalid",
-      "hl-corp-srv-090.lab.invalid",
-      "hl-claims-srv-037.lab.invalid"
-     ]
-    },
-    {
-     "cve": "CVE-2026-133469",
-     "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-     "vendor": "Vates",
-     "product": "Xen Orchestra",
-     "hosts": [
-      "hl-pay-lnx-033.lab.invalid",
-      "hl-corp-ws-039.lab.invalid"
-     ]
-    }
-   ],
-   "discovered": [
-    {
-     "cve": "CVE-2026-84357",
-     "host": "hl-portal-ws-012.lab.invalid"
-    },
-    {
-     "cve": "CVE-2026-84348",
-     "host": "hl-claims-ws-038.lab.invalid"
-    }
-   ],
-   "reopened": []
-  },
   {
    "date": "2026-11-27",
    "fixed": [
@@ -1922,6 +1786,28 @@
     {
      "cve": "CVE-2026-84355",
      "host": "hl-claims-ws-043.lab.invalid"
+    }
+   ],
+   "reopened": []
+  },
+  {
+   "date": "2026-12-26",
+   "fixed": [
+    {
+     "cve": "CVE-2026-142383",
+     "host": "hl-edge-fw-036.lab.invalid",
+     "owner": "Owen Park"
+    }
+   ],
+   "new_kev": [],
+   "discovered": [
+    {
+     "cve": "CVE-2026-84358",
+     "host": "hl-pay-ws-069.lab.invalid"
+    },
+    {
+     "cve": "CVE-2026-74904",
+     "host": "hl-portal-cld-008.lab.invalid"
     }
    ],
    "reopened": []
